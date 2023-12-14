@@ -1,5 +1,10 @@
+```
+dotnet new console --framework net8.0 --use-program-main
+```
 
-
+```
+dotnet run
+```
 
 * 查詢指定目錄的磁碟空間大小
 
