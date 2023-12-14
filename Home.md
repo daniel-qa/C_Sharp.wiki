@@ -6,6 +6,23 @@ dotnet new console --framework net8.0 --use-program-main
 dotnet run
 ```
 
+* 格式
+```
+namespace my_project
+{
+    using System;
+    using System.IO;
+
+    class Program
+    {
+        static void Main(string[] args)
+        {
+            Console.WriteLine("Hello, World!");
+        }
+    }
+}
+```
+
 * 查詢指定目錄的磁碟空間大小
 
 ```
