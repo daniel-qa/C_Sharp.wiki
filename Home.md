@@ -1,1 +1,30 @@
-Welcome to the C_Sharp wiki!
+
+
+
+
+```
+using System;
+using System.IO;
+
+class Program
+{
+    static void Main()
+    {
+        string directoryPath = @"C:\YourDirectoryPath"; // 替換成你想要查詢的目錄路徑
+
+        DriveInfo drive = new DriveInfo(Path.GetPathRoot(directoryPath));
+        long availableSpaceInBytes = drive.AvailableFreeSpace;
+        long availableSpaceInMB = availableSpaceInBytes / (1024 * 1024); // 轉換成MB
+
+        if (availableSpaceInMB < 100)
+        {
+            Console.WriteLine("磁碟空間不足，請釋放空間或移動檔案。");
+        }
+        else
+        {
+            Console.WriteLine("磁碟空間足夠。");
+        }
+    }
+}
+
+```
