@@ -1,3 +1,8 @@
+* 執行檔形式
+
+* 配合 Jenkins 
+
+
 ```
 dotnet new console --framework net8.0 --use-program-main
 ```
