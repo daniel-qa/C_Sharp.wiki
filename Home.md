@@ -4,7 +4,7 @@
 
 ***
 
-* [函式]()
+* [函式](https://github.com/daniel-qa/C_Sharp/wiki/%E5%87%BD%E5%BC%8F)
 
 
 ```
