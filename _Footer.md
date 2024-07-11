@@ -2,6 +2,6 @@
 
 * [主題](https://github.com/daniel-qa/C_Sharp/wiki/%E4%B8%BB%E9%A1%8C)
 
-* [入門]()
+* [入門](https://github.com/daniel-qa/C_Sharp/wiki/%E5%85%A5%E9%96%80)
 
 * [.Net Cli](https://learn.microsoft.com/zh-tw/dotnet/core/tools/)
