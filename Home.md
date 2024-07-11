@@ -1,7 +1,4 @@
-* 執行檔形式
-
-* 配合 Jenkins 
-
+# C SHARP
 ***
 
 * [函式](https://github.com/daniel-qa/C_Sharp/wiki/%E5%87%BD%E5%BC%8F)
