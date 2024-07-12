@@ -3,7 +3,7 @@
 * [Program.cs](https://github.com/daniel-qa/C_Sharp/blob/main/Sample/check_host_url/Program.cs)
 
 
-* 同步
+* 同步檢測 url
 
 ```
 using System;
@@ -15,7 +15,6 @@ class Program
     {
         // 定義要檢查的多個網址
         string[] urls = {
-            "https://account.teammodel.net",
             "https://www.teammodel.net",
             "https://sokrates.teammodel.org"
         };
