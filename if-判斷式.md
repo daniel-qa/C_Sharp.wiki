@@ -53,5 +53,19 @@ if (!(a == 0))
     Console.WriteLine("a 不等於 0");
 }
 
+```
 
+* else if
+
+```
+int score = 85;
+
+if (score >= 90)
+{
+    Console.WriteLine("成績等級：A");
+}
+else if (score >= 80)
+{
+    Console.WriteLine("成績等級：B");
+}
 ```
