@@ -1,9 +1,13 @@
 # Request
 
+## 說明
+
 * Newtonsoft.Json，用 NuGet 安裝
 
 * post的 response ，要反序例化的拆解，要自定義 PostResponse 的 class 結構
 
+
+## Get,Post 範例
 
 ```
 using System;
