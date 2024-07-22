@@ -1,35 +1,55 @@
 # Status Code
 
+
+* url 無法訪問時，會直接報錯，進 try catch
+
+* 只是設定不能直接訪問的 url ，則 response.IsSuccessStatusCode ，會是正常的
+
 ```
 using System;
-using System.Net;
 using System.Net.Http;
 
-class Program
+namespace StatusCode
 {
-    static void Main(string[] args)
+    internal class Program
     {
-        HttpClient client = new HttpClient();
-        HttpResponseMessage response = client.GetAsync("你的URL").Result; // 使用实际的URL替换
-
-        if (response.IsSuccessStatusCode)
+        static void Main(string[] args)
         {
-            string content = response.Content.ReadAsStringAsync().Result;
+            try
+            {
+                HttpClient client = new HttpClient();
+                HttpResponseMessage response = client.GetAsync("https://api.demo.net").Result; // 使用实际的URL替换
 
-            if (content.Trim().Equals("ok", StringComparison.OrdinalIgnoreCase))
-            {
-                Console.WriteLine("Response content is 'ok'.");
+                if (response.IsSuccessStatusCode)
+                {
+                    string content = response.Content.ReadAsStringAsync().Result;
+
+                    if (content.Trim().Equals("ok", StringComparison.OrdinalIgnoreCase))
+                    {
+                        Console.WriteLine("Response content is 'ok'.");
+                    }
+                    else
+                    {
+                        Console.WriteLine($"Response content is: {content}");
+                    }
+                }
+                else
+                {
+                    Console.WriteLine($"Response status code is: {(int)response.StatusCode} - {response.StatusCode}");
+                }
             }
-            else
+            catch (HttpRequestException e)
             {
-                Console.WriteLine($"Response content is: {content}");
+                Console.WriteLine($"Request error: {e.Message}");
             }
-        }
-        else
-        {
-            Console.WriteLine($"Response status code is: {(int)response.StatusCode} - {response.StatusCode}");
+            catch (Exception e)
+            {
+                Console.WriteLine($"An error occurred: {e.Message}");
+
+            }
         }
     }
 }
+
 
 ```
