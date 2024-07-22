@@ -21,3 +21,37 @@
 在等待的任务完成后，await 会继续执行后续代码，并恢复到原来的执行上下文。
 
 **这意味着，如果在 UI 线程中等待，完成后也会在 UI 线程中继续执行**。
+
+
+
+* 示例代码
+
+以下是一个简单的示例，展示如何使用 await 关键字：
+
+```
+using System;
+using System.Net.Http;
+using System.Threading.Tasks;
+
+class Program
+{
+    static async Task Main(string[] args)
+    {
+        string url = "https://api.github.com/repos/dotnet/roslyn";
+        string result = await FetchDataAsync(url);
+        Console.WriteLine(result);
+    }
+
+    static async Task<string> FetchDataAsync(string url)
+    {
+        using (HttpClient client = new HttpClient())
+        {
+            client.DefaultRequestHeaders.UserAgent.ParseAdd("Mozilla/5.0 (compatible; GrandCircus/1.0)");
+            HttpResponseMessage response = await client.GetAsync(url);
+            response.EnsureSuccessStatusCode();
+            string responseData = await response.Content.ReadAsStringAsync();
+            return responseData;
+        }
+    }
+}
+```
