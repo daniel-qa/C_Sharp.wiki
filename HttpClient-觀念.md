@@ -10,7 +10,7 @@
 
 ```
 HttpClient client = new HttpClient();
-HttpResponseMessage response = client.GetAsync("https://ies.habook.com.tw").Result; // 使用实际的URL替换
+HttpResponseMessage response = client.GetAsync("https://www.google.com").Result; // 使用实际的URL替换
 
 if (response.IsSuccessStatusCode)
 {
