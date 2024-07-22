@@ -65,11 +65,23 @@ await Task.WhenAll(task1, task2)
 
 ### 线程与上下文
 
-单线程异步：
+1 . 3单线程异步：
 
 await 的执行不会创建新线程，而是利用现有的线程执行异步操作。
 在大多数情况下，await 会恢复到原来的执行上下文（例如 UI 线程）。
 
+
+2 . 多线程并发：
+
+**如果需要并行计算或 I/O 操作，可以显式使用多个线程**，但这通常通过并发编程模型（如 **Task.Run**）来实现。
+
+* Task.Run 示例：
+
+```
+Task<string> task1 = Task.Run(() => FetchDataAsync(url1));
+Task<string> task2 = Task.Run(() => FetchDataAsync(url2));
+```
+通过理解这些机制，你可以更有效地编写异步代码，利用 C# 提供的强大并发和异步编程模型。
 
 ***
 
