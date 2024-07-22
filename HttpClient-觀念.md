@@ -21,7 +21,6 @@ else
 {
     Console.WriteLine($"Response status code is: {(int)response.StatusCode} - {response.StatusCode}");
 }
-
 ```
 
 使用 **HttpClientHandler** ，則可對 HTTP 客户端行為的細緻控制。它允許您配置各種屬性和方法，從而影響客户端的行為。這包括：
