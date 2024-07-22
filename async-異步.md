@@ -1,5 +1,80 @@
 # async 異步
 
+## 执行多个异步操作
+
+如果你希望并发执行多个异步操作，可以使用多个任务并等待它们全部完成。以下示例展示了如何并发执行两个 HTTP 请求：
+
+```
+using System;
+using System.Net.Http;
+using System.Threading.Tasks;
+
+class Program
+{
+    static async Task Main(string[] args)
+    {
+        Console.WriteLine("Starting...");
+
+        string url1 = "https://api.github.com/repos/dotnet/roslyn";
+        string url2 = "https://api.github.com/repos/dotnet/runtime";
+
+        Task<string> task1 = FetchDataAsync(url1);
+        Task<string> task2 = FetchDataAsync(url2);
+
+        string[] results = await Task.WhenAll(task1, task2);
+
+        Console.WriteLine("Fetched data from both URLs");
+        Console.WriteLine("Result from url1:");
+        Console.WriteLine(results[0]);
+        Console.WriteLine("Result from url2:");
+        Console.WriteLine(results[1]);
+
+        Console.WriteLine("Completed");
+    }
+
+    static async Task<string> FetchDataAsync(string url)
+    {
+        using (HttpClient client = new HttpClient())
+        {
+            client.DefaultRequestHeaders.UserAgent.ParseAdd("Mozilla/5.0 (compatible; GrandCircus/1.0)");
+            HttpResponseMessage response = await client.GetAsync(url);
+            response.EnsureSuccessStatusCode();
+            string responseData = await response.Content.ReadAsStringAsync();
+            return responseData;
+        }
+    }
+}
+```
+
+* 解释
+
+1 . **并发执行**：
+
+**使用 Task<string> 类型的变量 task1 和 task2 来启动两个异步操作**。
+
+**使用 Task.WhenAll(task1, task2) 等待所有任务完成**。
+
+2 . 等待所有任务：
+
+```
+await Task.WhenAll(task1, task2) 
+```
+会等待所有任务完成，然后返回一个结果数组。
+
+结果数组 results 包含每个任务的返回值。
+
+### 线程与上下文
+
+单线程异步：
+
+await 的执行不会创建新线程，而是利用现有的线程执行异步操作。
+在大多数情况下，await 会恢复到原来的执行上下文（例如 UI 线程）。
+
+
+***
+
+## 只使用 await ，還是順序執行，但不會把資源全佔住
+
 **await 关键字在 C# 中的主要功能是等待一个异步操作完成。**
 
 使用 await 可以在不阻塞线程的情况下暂停方法的执行，直到异步操作完成，然后继续执行后续的代码。
