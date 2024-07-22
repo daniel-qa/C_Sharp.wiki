@@ -5,6 +5,12 @@
 
 * 只是設定不能直接訪問的 url ，則 response.IsSuccessStatusCode ，會是正常的
 
+## 調用元件 
+
+**HttpClient, HttpResponseMessage** 
+
+
+
 ```
 using System;
 using System.Net.Http;
