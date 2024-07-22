@@ -4,18 +4,17 @@
 using System;
 using System.Net;
 using System.Net.Http;
-using System.Threading.Tasks;
 
 class Program
 {
-    static async Task Main(string[] args)
+    static void Main(string[] args)
     {
         HttpClient client = new HttpClient();
-        HttpResponseMessage response = await client.GetAsync("你的URL"); // 使用实际的URL替换
+        HttpResponseMessage response = client.GetAsync("你的URL").Result; // 使用实际的URL替换
 
         if (response.IsSuccessStatusCode)
         {
-            string content = await response.Content.ReadAsStringAsync();
+            string content = response.Content.ReadAsStringAsync().Result;
 
             if (content.Trim().Equals("ok", StringComparison.OrdinalIgnoreCase))
             {
@@ -32,4 +31,5 @@ class Program
         }
     }
 }
+
 ```
