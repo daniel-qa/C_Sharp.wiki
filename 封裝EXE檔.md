@@ -1,5 +1,15 @@
-## 封裝EXE檔
+# 封裝EXE檔
 
+## 針對比較低版本的程式
+
+```
+dotnet publish -c Release -r win-x64 --self-contained
+```
+
+p.s 在 .csproj 檔案的目錄，下 publish 指令
+
+
+***
 
 * 1. 编译项目：使用命令行工具进入项目目录，执行「**dotnet build**」命令进行编译。
 
