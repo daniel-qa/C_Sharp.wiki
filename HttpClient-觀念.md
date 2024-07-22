@@ -1,8 +1,30 @@
 # HttpClient
 
-## HttpClientHandler
 
-HttpClientHandler 類別提供了對 HTTP 客户端行為的細緻控制。它允許您配置各種屬性和方法，從而影響客户端的行為。這包括：
+
+## HttpClient 和 HttpClientHandler 
+
+只使用 **HttpClient**，可進行最基本的 Request 操作
+
+* ex
+
+```
+HttpClient client = new HttpClient();
+HttpResponseMessage response = client.GetAsync("https://ies.habook.com.tw").Result; // 使用实际的URL替换
+
+if (response.IsSuccessStatusCode)
+{
+    string content = response.Content.ReadAsStringAsync().Result;
+    Console.WriteLine(content);
+}
+else
+{
+    Console.WriteLine($"Response status code is: {(int)response.StatusCode} - {response.StatusCode}");
+}
+
+``
+
+使用 **HttpClientHandler** ，則可對 HTTP 客户端行為的細緻控制。它允許您配置各種屬性和方法，從而影響客户端的行為。這包括：
 
 **連接設置** :您可以配置 HttpClientHandler 以使用代理伺服器、設置憑據和控制連接池的大小。
 **請求設置** :您可以配置 HttpClientHandler 以控制自動重定向、啟用解壓縮和設置請求標頭。
