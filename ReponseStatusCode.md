@@ -3,7 +3,7 @@
 
 * url 無法訪問時，會直接報錯，進 try catch
 
-* 只是設定不能直接訪問的 url ，則 **response.IsSuccessStatusCode** ，會是 **False** , **response.StatusCode** 會是 **NotFound**
+* **只是設定不能直接訪問的 url** ，則 **response.IsSuccessStatusCode** ，會是 **False** , **response.StatusCode** 會是 **NotFound**
 
 ## 調用元件 
 
