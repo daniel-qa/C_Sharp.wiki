@@ -5,6 +5,8 @@
 
 * **只是設定不能直接訪問的 url** ，則 **response.IsSuccessStatusCode** 會是 **False** , **response.StatusCode** 會是 **NotFound**
 
+* 可以正常訪問 url，response.StatusCode 會是 OK
+
 ## 調用元件 
 
 **HttpClient, HttpResponseMessage** 
