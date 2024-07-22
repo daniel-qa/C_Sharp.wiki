@@ -1,5 +1,48 @@
 # async 異步
 
+## Task.run 的範例
+
+```
+using System;
+using System.Net.Http;
+using System.Threading.Tasks;
+
+class Program
+{
+    static async Task Main(string[] args)
+    {
+        Console.WriteLine("Starting...");
+
+        // 使用 Task.Run 将 HTTP 请求移到后台线程
+        Task<string> fetchTask = Task.Run(() => FetchDataAsync("https://jsonplaceholder.typicode.com/todos/1"));
+
+        // 这里可以做其他工作，主线程不会被阻塞
+        Console.WriteLine("Doing other work on the main thread...");
+
+        // 等待 fetchTask 完成，并获取结果
+        string result = await fetchTask;
+        Console.WriteLine($"Fetched data: {result}");
+
+        Console.WriteLine("Completed");
+    }
+
+    static async Task<string> FetchDataAsync(string url)
+    {
+        using (HttpClient client = new HttpClient())
+        {
+            HttpResponseMessage response = await client.GetAsync(url);
+            response.EnsureSuccessStatusCode();
+            string responseData = await response.Content.ReadAsStringAsync();
+            return responseData;
+        }
+    }
+}
+
+```
+
+
+***
+
 ## 执行多个异步操作
 
 如果你希望并发执行多个异步操作，可以使用多个任务并等待它们全部完成。以下示例展示了如何并发执行两个 HTTP 请求：
