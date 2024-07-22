@@ -9,6 +9,34 @@ dotnet publish -c Release -r win-x64 --self-contained
 p.s 在 .csproj 檔案的目錄，下 publish 指令
 
 
+
+* .csproj 的設定參考
+
+```
+<Project Sdk="Microsoft.NET.Sdk.WindowsDesktop">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>netcoreapp3.1</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <PublishSingleFile>true</PublishSingleFile>
+    <RuntimeIdentifier>win-x64</RuntimeIdentifier>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Newtonsoft.Json" Version="13.0.3" />
+  </ItemGroup>
+
+</Project>
+```
+
+主要是這兩項目
+
+```
+<PublishSingleFile>true</PublishSingleFile>
+<RuntimeIdentifier>win-x64</RuntimeIdentifier>
+```
+
 ***
 
 * 1. 编译项目：使用命令行工具进入项目目录，执行「**dotnet build**」命令进行编译。
