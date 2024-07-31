@@ -1,5 +1,21 @@
 # Request
 
+## 同步 post 的作法
+
+* 原先異步的作法
+```
+Task<HttpResponseMessage> responseB = client.PostAsync(strAPIUrl, content, cancellationToken);
+```
+
+* 同步的作法
+
+```
+HttpResponseMessage responseB = client.PostAsync(strAPIUrl, content, cancellationToken).Result;
+
+```
+
+
+***
 ## Get,Post 範例
 
 * Newtonsoft.Json，用 NuGet 安裝
