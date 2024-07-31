@@ -11,7 +11,6 @@ Task<HttpResponseMessage> responseB = client.PostAsync(strAPIUrl, content, cance
 
 ```
 HttpResponseMessage responseB = client.PostAsync(strAPIUrl, content, cancellationToken).Result;
-
 ```
 
 
