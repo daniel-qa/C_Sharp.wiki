@@ -8,6 +8,7 @@
 
 改同步
 
+> 去 await, 結尾加入 .Result
 ```
    string responseString = responseB.Content.ReadAsStringAsync().Result;
 ```
