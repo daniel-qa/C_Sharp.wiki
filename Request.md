@@ -2,7 +2,7 @@
 
 ## 同步 post 的作法
 
-**client.PostAsync()**
+[**client.PostAsync()**](https://github.com/daniel-qa/C_Sharp/wiki/client.PostAsync())
 
 * 原先異步的作法
 ```
