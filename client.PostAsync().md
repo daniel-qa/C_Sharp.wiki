@@ -74,4 +74,29 @@ public class Program
 }
 ```
 
+## 同步使用
+
+如前所述，**如果需要同步地發送請求，可以使用 .Result 或 .Wait() 來等待異步操作完成**：
+
+```
+try
+{
+    var jsonContent = new StringContent("{\"name\":\"John\", \"age\":30}", Encoding.UTF8, "application/json");
+    HttpResponseMessage response = client.PostAsync(strAPIUrl, jsonContent).Result;
+
+    if (response.IsSuccessStatusCode)
+    {
+        string responseData = response.Content.ReadAsStringAsync().Result;
+        Console.WriteLine("Response data: " + responseData);
+    }
+    else
+    {
+        Console.WriteLine("Error: " + response.StatusCode);
+    }
+}
+catch (AggregateException e)
+{
+    Console.WriteLine($"Request error: {e.Message}");
+}
+```
 
