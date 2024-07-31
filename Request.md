@@ -2,6 +2,8 @@
 
 ## 同步 post 的作法
 
+**client.PostAsync()**
+
 * 原先異步的作法
 ```
 Task<HttpResponseMessage> responseB = client.PostAsync(strAPIUrl, content, cancellationToken);
