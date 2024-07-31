@@ -41,7 +41,7 @@ cts.Cancel();
 
 * **在操作中檢查 CancellationToken**
 
-需要取消的操作應該定期檢查 CancellationToken 的狀態，以響應取消請求：
+需要取消的操作**應該定期檢查 CancellationToken 的狀態，以響應取消請求**：
 
 ```
 public async Task SomeCancelableOperation(CancellationToken token)
