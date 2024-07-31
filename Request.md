@@ -19,6 +19,11 @@ HttpResponseMessage responseB = client.PostAsync(strAPIUrl, content, cancellatio
 
 * [**CancellationToken**](https://github.com/daniel-qa/C_Sharp/wiki/CancellationToken)
 
+```
+CancellationTokenSource cts = new CancellationTokenSource();
+CancellationToken token = cts.Token;
+```
+
 CancellationToken 是一个用来传播取消操作的通知机制，在处理异步操作时非常有用。使用 CancellationToken 可以允许你在异步操作进行过程中取消操作，比如取消HTTP请求。
 
 
