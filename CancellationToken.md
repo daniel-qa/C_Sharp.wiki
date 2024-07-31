@@ -59,3 +59,57 @@ public async Task SomeCancelableOperation(CancellationToken token)
     }
 }
 ```
+
+## 示例
+
+以下是**如何使用 CancellationToken 來取消 HTTP 請求的完整示例**：
+
+```
+using System;
+using System.Net.Http;
+using System.Threading;
+using System.Threading.Tasks;
+
+public class Program
+{
+    public static async Task Main(string[] args)
+    {
+        using (HttpClient client = new HttpClient())
+        using (CancellationTokenSource cts = new CancellationTokenSource())
+        {
+            string strAPIUrl = "https://example.com/api/data";
+            var jsonContent = new StringContent("{\"name\":\"John\", \"age\":30}", Encoding.UTF8, "application/json");
+
+            // 開始一個異步任務來模擬取消請求
+            Task.Run(() =>
+            {
+                Thread.Sleep(500); // 等待500毫秒後取消
+                cts.Cancel();
+            });
+
+            try
+            {
+                HttpResponseMessage response = await client.PostAsync(strAPIUrl, jsonContent, cts.Token);
+
+                if (response.IsSuccessStatusCode)
+                {
+                    string responseData = await response.Content.ReadAsStringAsync();
+                    Console.WriteLine("Response data: " + responseData);
+                }
+                else
+                {
+                    Console.WriteLine("Error: " + response.StatusCode);
+                }
+            }
+            catch (HttpRequestException e)
+            {
+                Console.WriteLine($"Request error: {e.Message}");
+            }
+            catch (OperationCanceledException)
+            {
+                Console.WriteLine("Request was canceled.");
+            }
+        }
+    }
+}
+```
