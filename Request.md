@@ -4,6 +4,8 @@
 
 [**client.PostAsync()**](https://github.com/daniel-qa/C_Sharp/wiki/client.PostAsync())
 
+[Bearer token](https://github.com/daniel-qa/C_Sharp/wiki/Bearer-token)
+
 * 原先異步的作法
 ```
 Task<HttpResponseMessage> responseB = client.PostAsync(strAPIUrl, content, cancellationToken);
