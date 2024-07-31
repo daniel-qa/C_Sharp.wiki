@@ -13,6 +13,7 @@ Task<HttpResponseMessage> responseB = client.PostAsync(strAPIUrl, content, cance
 HttpResponseMessage responseB = client.PostAsync(strAPIUrl, content, cancellationToken).Result;
 ```
 
+拿掉 Task 前綴，最後加上 Result 結尾
 
 ***
 ## Get,Post 範例
