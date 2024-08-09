@@ -5,6 +5,16 @@
 
 > 呼叫
 
+1 . 先組 API url
+
+2 . 再組輸入參數的 content
+
+3 . 呼叫 HttpClientPostHeaderAsync ，再把再加入 header 的 token 傳入
+
+4 . 回傳 Response 字串 rult ,  
+
+5 . 再把 rult 反序例化，取得 json 字串
+
 ```
 string strApiUrl = MainWindow.cs2APIInfo.ApiHostIP + "/oauth2/profile";           
 
@@ -18,9 +28,9 @@ CoreService2LoginParam loginParam = new CoreService2LoginParam
 };
 
 HttpContent content = new StringContent(JsonConvert.SerializeObject(loginParam), Encoding.UTF8, "application/json");
+
 CancellationTokenSource cts = new CancellationTokenSource();
 CancellationToken token = cts.Token;
-
 
 var rult = MyIesClass.HttpClientPostHeaderAsync(strApiUrl, content, "X-Auth-IdToken", ApiResult.id_token, token).Result;
        
