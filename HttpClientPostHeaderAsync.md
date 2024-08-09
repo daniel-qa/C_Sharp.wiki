@@ -33,6 +33,11 @@ CancellationTokenSource cts = new CancellationTokenSource();
 CancellationToken token = cts.Token;
 
 var rult = MyIesClass.HttpClientPostHeaderAsync(strApiUrl, content, "X-Auth-IdToken", ApiResult.id_token, token).Result;
+
+
+// 反序例化，取得 json 字串
+if (rult.statusCode == HttpStatusCode.OK)
+     myApiResult = JsonConvert.DeserializeObject<CoreService2LoginParam>(rult.responseStr);
        
 ```
 
