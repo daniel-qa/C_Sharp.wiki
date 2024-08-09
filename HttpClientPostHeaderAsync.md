@@ -46,51 +46,51 @@ if (rult.statusCode == HttpStatusCode.OK)
 
 ```
     public async static Task<HttpReqRult> HttpClientPostHeaderAsync(string strAPIUrl, HttpContent content, string HeaderName, string HeaderValue, CancellationToken cancellationToken)
-    {
-        HttpReqRult httpRult = new HttpReqRult();
-        string responString = string.Empty;
-        using (var httpClientHandler = new HttpClientHandler())
-        {
-            httpClientHandler.ServerCertificateCustomValidationCallback = (message, cert, chain, errors) => { return true; };
-            using (var client = new HttpClient(httpClientHandler))
-            {
-                client.DefaultRequestVersion = new Version(2, 0);
-                client.DefaultRequestHeaders.Add(HeaderName, HeaderValue);
-                if (!string.IsNullOrEmpty(CoreService2.accessTokenDynamic))
-                {
-                    client.DefaultRequestHeaders.Add("Authorization", "Bearer " + CoreService2.accessTokenDynamic);                 
-                }
-                
-				// Client.PostAsync
-				Task<HttpResponseMessage> responseB = client.PostAsync(strAPIUrl, content, cancellationToken);
+{
+	HttpReqRult httpRult = new HttpReqRult();
+	string responString = string.Empty;
+	using (var httpClientHandler = new HttpClientHandler())
+	{
+		httpClientHandler.ServerCertificateCustomValidationCallback = (message, cert, chain, errors) => { return true; };
+		using (var client = new HttpClient(httpClientHandler))
+		{
+			client.DefaultRequestVersion = new Version(2, 0);
+			client.DefaultRequestHeaders.Add(HeaderName, HeaderValue);
+			if (!string.IsNullOrEmpty(CoreService2.accessTokenDynamic))
+			{
+				client.DefaultRequestHeaders.Add("Authorization", "Bearer " + CoreService2.accessTokenDynamic);                 
+			}
+			
+			// Client.PostAsync
+			Task<HttpResponseMessage> responseB = client.PostAsync(strAPIUrl, content, cancellationToken);
+			
+			try
+			{
+				HttpResponseMessage responB = responseB.Result;
+				responB.Content.Headers.ContentType = new MediaTypeHeaderValue("application/json");
+				responString = await responB.Content.ReadAsStringAsync();
+				httpRult.statusCode = responseB.Result.StatusCode;
+				httpRult.responseStr = responString;                 
 				
-                try
-                {
-                    HttpResponseMessage responB = responseB.Result;
-                    responB.Content.Headers.ContentType = new MediaTypeHeaderValue("application/json");
-                    responString = await responB.Content.ReadAsStringAsync();
-                    httpRult.statusCode = responseB.Result.StatusCode;
-                    httpRult.responseStr = responString;                 
-                    
-					string headerName = HeaderName;
-                    string headerValue = HeaderValue;
-                    if (httpRult.statusCode != HttpStatusCode.OK)
-                    {
-                        string cnt = content.ReadAsStringAsync().Result;
-                        StringBuilder sb = new StringBuilder();
-                        sb.Append(httpRult.statusCode.ToString() + " <= " + strAPIUrl + Environment.NewLine);
-                        sb.Append("responString : " + responString + Environment.NewLine);
-                        sb.Append("HeaderName : " + headerName + Environment.NewLine + "HeaderValue : " + headerValue + Environment.NewLine);
-                        sb.Append("HttpContent : " + cnt + Environment.NewLine);
-                        sb.Append("bear : " + CoreService2.accessTokenDynamic + Environment.NewLine);                    
-                    }
-                }
-                catch (Exception e)
-                {
-                
-                }
-            }
-        }
-        return httpRult;
-    }
+				string headerName = HeaderName;
+				string headerValue = HeaderValue;
+				if (httpRult.statusCode != HttpStatusCode.OK)
+				{
+					string cnt = content.ReadAsStringAsync().Result;
+					StringBuilder sb = new StringBuilder();
+					sb.Append(httpRult.statusCode.ToString() + " <= " + strAPIUrl + Environment.NewLine);
+					sb.Append("responString : " + responString + Environment.NewLine);
+					sb.Append("HeaderName : " + headerName + Environment.NewLine + "HeaderValue : " + headerValue + Environment.NewLine);
+					sb.Append("HttpContent : " + cnt + Environment.NewLine);
+					sb.Append("bear : " + CoreService2.accessTokenDynamic + Environment.NewLine);                    
+				}
+			}
+			catch (Exception e)
+			{
+			
+			}
+		}
+	}
+	return httpRult;
+}
 ```
