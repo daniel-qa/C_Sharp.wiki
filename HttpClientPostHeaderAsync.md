@@ -17,7 +17,7 @@
 
 ```
 string strApiUrl = MainWindow.cs2APIInfo.ApiHostIP + "/oauth2/profile";  
-ProfileInfoParam myApiResult;         
+ProfileInfoParam  myApiResult = new  ProfileInfoParam();
 
 // login Param
 CoreService2LoginParam loginParam = new CoreService2LoginParam
