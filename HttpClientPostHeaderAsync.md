@@ -45,7 +45,7 @@ if (rult.statusCode == HttpStatusCode.OK)
 > HttpClientPostHeaderAsync
 
 ```
-    public async static Task<HttpReqRult> HttpClientPostHeaderAsync(string strAPIUrl, HttpContent content, string HeaderName, string HeaderValue, CancellationToken cancellationToken)
+public async static Task<HttpReqRult> HttpClientPostHeaderAsync(string strAPIUrl, HttpContent content, string HeaderName, string HeaderValue, CancellationToken cancellationToken)
 {
 	HttpReqRult httpRult = new HttpReqRult();
 	string responString = string.Empty;
