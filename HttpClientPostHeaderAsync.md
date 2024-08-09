@@ -16,7 +16,8 @@
 5 . 再把 rult 反序例化，取得 json 字串
 
 ```
-string strApiUrl = MainWindow.cs2APIInfo.ApiHostIP + "/oauth2/profile";           
+string strApiUrl = MainWindow.cs2APIInfo.ApiHostIP + "/oauth2/profile";  
+ProfileInfoParam myApiResult;         
 
 // login Param
 CoreService2LoginParam loginParam = new CoreService2LoginParam
@@ -37,7 +38,7 @@ var rult = MyIesClass.HttpClientPostHeaderAsync(strApiUrl, content, "X-Auth-IdTo
 
 // 反序例化，取得 json 字串
 if (rult.statusCode == HttpStatusCode.OK)
-     myApiResult = JsonConvert.DeserializeObject<CoreService2LoginParam>(rult.responseStr);
+     myApiResult = JsonConvert.DeserializeObject<ProfileInfoParam>(rult.responseStr);
        
 ```
 
