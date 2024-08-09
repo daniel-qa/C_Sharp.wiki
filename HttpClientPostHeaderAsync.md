@@ -6,24 +6,24 @@
 > 呼叫
 
 ```
+string strApiUrl = MainWindow.cs2APIInfo.ApiHostIP + "/oauth2/profile";           
 
-       string strApiUrl = MainWindow.cs2APIInfo.ApiHostIP + "/oauth2/profile";           
+// login Param
+CoreService2LoginParam loginParam = new CoreService2LoginParam
+{
+	grant_type = "get",
+	client_id = "917d02f2-5b91-404e-a71d-7bdd926ddd81",
+	id_token = ApiResult.id_token,
+	nonce = "12312233"      //ClientSecert
+};
 
-	// login Param
-	CoreService2LoginParam loginParam = new CoreService2LoginParam
-	{
-		grant_type = "get",
-		client_id = "917d02f2-5b91-404e-a71d-7bdd926ddd81",
-		id_token = ApiResult.id_token,
-		nonce = "12312233"      //ClientSecert
-	};
-
-	HttpContent content = new StringContent(JsonConvert.SerializeObject(loginParam), Encoding.UTF8, "application/json");
-	CancellationTokenSource cts = new CancellationTokenSource();
-	CancellationToken token = cts.Token;
+HttpContent content = new StringContent(JsonConvert.SerializeObject(loginParam), Encoding.UTF8, "application/json");
+CancellationTokenSource cts = new CancellationTokenSource();
+CancellationToken token = cts.Token;
 
 
-	var rult = MyIesClass.HttpClientPostHeaderAsync(strApiUrl, content, "X-Auth-IdToken", ApiResult.id_token, token).Result;
+var rult = MyIesClass.HttpClientPostHeaderAsync(strApiUrl, content, "X-Auth-IdToken", ApiResult.id_token, token).Result;
+       
 ```
 
 > HttpClientPostHeaderAsync
