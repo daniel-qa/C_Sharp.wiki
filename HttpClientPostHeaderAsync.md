@@ -16,7 +16,7 @@
 5 . 再把 rult 反序例化，取得 json 字串
 
 ```
-string strApiUrl = MainWindow.cs2APIInfo.ApiHostIP + "/oauth2/profile";  
+string strApiUrl = ApiHostIP + "/oauth2/profile";  
 ProfileInfoParam  myApiResult = new  ProfileInfoParam();
 
 // login Param
