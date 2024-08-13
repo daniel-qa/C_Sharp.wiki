@@ -2,6 +2,13 @@
 
 在專案資料夾(.csproj 檔的目錄下)，執行 publish 指令封裝
 
+```
+dotnet publish -c Release -r win-x64 --self-contained
+```
+
+
+***
+
 ## 針對比較低版本的程式
 
 
