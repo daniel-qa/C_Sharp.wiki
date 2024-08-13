@@ -1,12 +1,16 @@
 # 封裝EXE檔
 
+在專案資料夾(.csproj 檔的目錄下)，執行 publish 指令封裝
+
 ## 針對比較低版本的程式
+
+
 
 ```
 dotnet publish -c Release -r win-x64 --self-contained
 ```
 
-p.s 在 .csproj 檔案的目錄，下 publish 指令
+p.s **在 .csproj 檔案的目錄，下 publish 指令**
 
 
 
