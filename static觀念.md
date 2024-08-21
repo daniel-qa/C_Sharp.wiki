@@ -43,11 +43,11 @@ static string device_id,channel_id,channel_pin;
 ```
 public static class SseRequestHeaders
 {
-    public static string XAuthNAME { get; set; } // 請填入產品名稱(ClientID Name)，必須填入
-    public static string XAuthDID { get; set; } // 請填入裝置唯一碼(Device ID)，非必須僅HiTeach、HiTeachCC
-    public static string XAuthCID { get; set; } // 請填入教室頻道號碼(Channel ID)，非必須僅HiTeach、HiTeachCC
-    public static string XAuthPIN { get; set; } // 請填入教室PIN碼，非必須僅HiTeach、HiTeachCC
-    public static string XAuthAPP { get; set; } // 請填入應用代號，議課功能(sok)、互動功能(irs)、非必須僅HiTeach、HiTeachCC
+    public static string XAuthNAME { get; set; } // 請填入產品名稱(ClientID Name)
+    public static string XAuthDID { get; set; } // 請填入裝置唯一碼(Device ID)
+    public static string XAuthCID { get; set; } // 請填入教室頻道號碼(Channel ID)
+    public static string XAuthPIN { get; set; } // 請填入教室PIN碼
+    public static string XAuthAPP { get; set; } // 請填入應用代號
 }
 ```
 * 使用範例
