@@ -94,3 +94,5 @@ fetch(url).then(response => {
   })
 });
 ```
+
+主要是用到了 ReadableStream 取得 Stream 的資料。目前支援度也蠻高的(只看主流瀏覽器的話）因此 **ReadableStream 應該是現今處理 SSE 更好的做法**。
