@@ -2,6 +2,24 @@
 
 ## SSEClient 範例
 
+* 呼叫
+
+```
+ string url = "https://host/service/sse";
+ CancellationTokenSource cts = new CancellationTokenSource();
+
+ SSEClient sseClient = new SSEClient();
+ sseClient.StartSSEConnection(url, cts.Token);
+
+ cts.Cancel(); // Cancel SSE connection if needed
+
+ Console.WriteLine(sseClient.sid);
+
+```
+
+
+* SSEClient Class
+
 ```
  public class DataObject
  {        
