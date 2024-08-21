@@ -1,5 +1,109 @@
 # Using server-sent events
 
+## SSEClient 範例
+
+```
+ public class DataObject
+ {        
+     public string sid { get; set; }
+ }
+
+ public class SSEClient
+ {
+     private readonly HttpClient _httpClient;
+     public string sid { get; set; }
+
+     public SSEClient()
+     {
+         _httpClient = new HttpClient();
+         _httpClient.DefaultRequestHeaders.Add("X-Auth-Name", "HiTeach");
+         _httpClient.DefaultRequestHeaders.Add("X-Auth-DID", Program.device_id);
+         _httpClient.DefaultRequestHeaders.Add("X-Auth-CID", Program.channel_id);
+         _httpClient.DefaultRequestHeaders.Add("X-Auth-PIN", "1001");
+         _httpClient.DefaultRequestHeaders.Add("X-Auth-APP", "irs");
+     }
+
+     public void StartSSEConnection(string url, CancellationToken cancellationToken)
+     {
+         try
+         {
+             var request = new HttpRequestMessage(HttpMethod.Get, url);
+             HttpResponseMessage response = _httpClient.SendAsync(request, HttpCompletionOption.ResponseHeadersRead, cancellationToken).Result;
+
+             response.EnsureSuccessStatusCode();
+
+             // Reading SSE messages from the response stream
+             using (var responseStream = response.Content.ReadAsStreamAsync().Result)
+             using (var reader = new StreamReader(responseStream))
+             {
+                 while (!reader.EndOfStream)
+                 {
+                     string line = reader.ReadLine();
+                     if (string.IsNullOrWhiteSpace(line))
+                         continue;
+
+                     // Process the received SSE message (parse and handle)
+                     Console.WriteLine("Received SSE message: " + line);
+
+                     if (line.Contains("sid"))
+                     {
+                         // 取得 sid
+                         string jsonString = line.Substring("data: ".Length);
+
+                         // 反序列化 JSON 字符串到 DataObject 对象
+                         DataObject dataObject = JsonConvert.DeserializeObject<DataObject>(jsonString);
+
+                         // 访问 sid 的值
+                         string sidValue = dataObject.sid;
+
+                         sid = sidValue;
+
+                         // 输出 sid 的值
+                         Console.WriteLine("sid 的值为: " + sidValue);
+
+
+                         cancellationToken.ThrowIfCancellationRequested();
+                         break;
+                     }
+                     else
+                     {
+                         cancellationToken.ThrowIfCancellationRequested();
+
+                         Console.WriteLine("未取得 sid");
+                         sid = "";
+                         break;
+                     }
+                 }
+             }
+         }
+         catch (HttpRequestException ex)
+         {
+             Console.WriteLine($"HTTP request error: {ex.Message}");
+         }
+         catch (OperationCanceledException)
+         {
+             Console.WriteLine("SSE connection was canceled.");
+         }
+         catch (Exception ex)
+         {
+             Console.WriteLine($"Error during SSE connection: {ex.Message}");
+         }
+         finally
+         {
+             // Clean up or perform final actions as needed
+             _httpClient.Dispose();
+         }
+     }
+ }
+
+```
+
+
+
+
+
+***
+
 [#](https://blackbing.medium.com/%E6%B7%BA%E8%AB%87-server-sent-events-9c81ef21ca8e)
 
 
