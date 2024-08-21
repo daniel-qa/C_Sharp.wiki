@@ -34,3 +34,22 @@ Content-Type: "text/event-stream"
 **接著在需要回應時提供 response 就可以讓 client 端收到正確訊息**。
 
 具體的範例可以參考 [MDN 的 Using server-sent events](https://developer.mozilla.org/en-US/docs/Web/API/Server-sent_events/Using_server-sent_events#sending_events_from_the_server) 。
+
+##　前端接收訊息
+
+而前端則是透過 **[EventSource](https://developer.mozilla.org/en-US/docs/Web/API/EventSource) API** 來處理，具體範例也很簡單：
+
+```
+const sse = new EventSource('/api/v1/sse');
+
+sse.addEventListener("notice", (e) => {
+  console.log(e.data)
+});
+sse.addEventListener("update", (e) => {
+  console.log(e.data)
+})
+
+sse.addEventListener("message", (e) => {
+  console.log(e.data)
+});
+```
