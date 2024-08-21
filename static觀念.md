@@ -35,3 +35,27 @@ static string device_id,channel_id,channel_pin;
 當某些數據在整個類的所有實例之間共享時。
 當需要在不創建類實例的情況下訪問某些數據時。
 ```
+
+* 不實作，就使用 class 的變數
+
+要加 static 
+
+```
+public static class SseRequestHeaders
+{
+    public static string XAuthNAME { get; set; } // 請填入產品名稱(ClientID Name)，必須填入
+    public static string XAuthDID { get; set; } // 請填入裝置唯一碼(Device ID)，非必須僅HiTeach、HiTeachCC
+    public static string XAuthCID { get; set; } // 請填入教室頻道號碼(Channel ID)，非必須僅HiTeach、HiTeachCC
+    public static string XAuthPIN { get; set; } // 請填入教室PIN碼，非必須僅HiTeach、HiTeachCC
+    public static string XAuthAPP { get; set; } // 請填入應用代號，議課功能(sok)、互動功能(irs)、非必須僅HiTeach、HiTeachCC
+}
+```
+* 使用範例
+```
+        // 設定靜態類的靜態屬性來傳遞參數
+        SseRequestHeaders.XAuthNAME = "填入產品名稱";
+        SseRequestHeaders.XAuthDID = "填入裝置唯一碼";
+        SseRequestHeaders.XAuthCID = "填入教室頻道號碼";
+        SseRequestHeaders.XAuthPIN = "填入教室PIN碼";
+        SseRequestHeaders.XAuthAPP = "填入應用代號";
+```
