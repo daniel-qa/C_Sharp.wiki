@@ -52,10 +52,10 @@ public static class SseRequestHeaders
 ```
 * 使用範例
 ```
-        // 設定靜態類的靜態屬性來傳遞參數
-        SseRequestHeaders.XAuthNAME = "填入產品名稱";
-        SseRequestHeaders.XAuthDID = "填入裝置唯一碼";
-        SseRequestHeaders.XAuthCID = "填入教室頻道號碼";
-        SseRequestHeaders.XAuthPIN = "填入教室PIN碼";
-        SseRequestHeaders.XAuthAPP = "填入應用代號";
+// 設定靜態類的靜態屬性來傳遞參數
+SseRequestHeaders.XAuthNAME = "填入產品名稱";
+SseRequestHeaders.XAuthDID = "填入裝置唯一碼";
+SseRequestHeaders.XAuthCID = "填入教室頻道號碼";
+SseRequestHeaders.XAuthPIN = "填入教室PIN碼";
+SseRequestHeaders.XAuthAPP = "填入應用代號";
 ```
