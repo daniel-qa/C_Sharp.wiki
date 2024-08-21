@@ -13,6 +13,7 @@
 
  cts.Cancel(); // Cancel SSE connection if needed
 
+ // 取得資料
  Console.WriteLine(sseClient.sid);
 
 ```
