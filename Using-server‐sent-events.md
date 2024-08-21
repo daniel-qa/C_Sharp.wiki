@@ -76,3 +76,21 @@ SSE 的限制是
 **不過隨著技術的演進，fetch API 也已經可以支援 stream data 了**，而且 fetch API 就可以**支援各種 custom Header** 了，也不再有什麼限制，前端實作也不難，搭配 **ReadableStream 的 pull callback 就可以接收 Server 發送的訊息**。
 
 範例：
+
+```
+fetch(url).then(response => {
+  const reader = response.body
+    .pipeThrough(new TextDecoderStream())
+    .getReader();
+  const stream = new ReadableStream({
+    start() {
+      reader.read().then(() => null);
+    },
+    pull() {
+      reader.read().then(({
+        value
+      }) => console.log(value))
+    }
+  })
+});
+```
