@@ -96,3 +96,12 @@ fetch(url).then(response => {
 ```
 
 主要是用到了 ReadableStream 取得 Stream 的資料。目前支援度也蠻高的(只看主流瀏覽器的話）因此 **ReadableStream 應該是現今處理 SSE 更好的做法**。
+
+
+## 總結
+
+根據上述的結論，SSE 當初目的是為了提供比 websocket 更簡便實作的方法，由 XMLHttpRequest 延伸而來。但因為 fetch API 的支援度更廣，因此交由 fetch API 去處理 stream 的處理。
+
+會有這次的研究主要也是因為 SSE 不支援 custom header，進而想要了解原因，因此找到了更好的方式來處理，雖然同樣是處理 SSE，fetch 卻叫做 fetch stream，因此我一開始找不到相關的討論。深挖了一下才發現有這段背景故事。
+
+同事問我要怎麼取捨到底是否需要用 polyfill，基本上 polyfill 應該是要根據 spec 支援尚未實作的瀏覽器來做使用。以 [event-source-polyfill](https://github.com/Yaffle/EventSource) 來說，他反而是支援了 spec 沒有的功能，因此我會認為這個 polyfill 的實作只是一種 workaround，可以的話找到 native support 的方法才會是更好的解法。
