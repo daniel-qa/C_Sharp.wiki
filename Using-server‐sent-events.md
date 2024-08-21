@@ -21,3 +21,12 @@
 轉檔需要通知 client 端處理進度。
 
 非同步的商業邏輯處理需要通知 client 端狀況。
+
+
+## 從 Server 傳送訊息
+
+要從 Server 傳送訊息也蠻簡單的，**只要在 response 宣告 header** 。
+
+```
+Content-Type: "text/event-stream"
+```
