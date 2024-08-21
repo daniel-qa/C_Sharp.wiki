@@ -65,3 +65,7 @@ SSE 的限制是
 **只能處理基本 text 的訊息**，
 
 **不能自訂 custom header** ，例如**要傳 Authorization 就不行**。這個問題其實蠻大的，因為通常會需要做這種需求都會需要驗證使用者登入狀態，用 header 來處理 auth。
+
+## polyfill
+
+不過還好當初 SSE 在瀏覽器功能尚未完全支援的年代有人開發了 **[EventSource polyfill](https://github.com/Yaffle/EventSource)**。並且**添加了 custom header** 的功能，因此大部分的需求也還是可以解決。
