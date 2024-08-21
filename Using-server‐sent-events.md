@@ -53,3 +53,15 @@ sse.addEventListener("message", (e) => {
   console.log(e.data)
 });
 ```
+
+建立好連線之後就可以接收 SSE 的訊息做後續的處理。
+
+## 限制
+
+SSE 的限制是
+
+有限的連線數。
+
+**只能處理基本 text 的訊息**，
+
+**不能自訂 custom header** ，例如**要傳 Authorization 就不行**。這個問題其實蠻大的，因為通常會需要做這種需求都會需要驗證使用者登入狀態，用 header 來處理 auth。
