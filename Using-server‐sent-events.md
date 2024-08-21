@@ -69,3 +69,10 @@ SSE 的限制是
 ## polyfill
 
 不過還好當初 SSE 在瀏覽器功能尚未完全支援的年代有人開發了 **[EventSource polyfill](https://github.com/Yaffle/EventSource)**。並且**添加了 custom header** 的功能，因此大部分的需求也還是可以解決。
+
+
+## Fetch Stream
+
+**不過隨著技術的演進，fetch API 也已經可以支援 stream data 了**，而且 fetch API 就可以**支援各種 custom Header** 了，也不再有什麼限制，前端實作也不難，搭配 **ReadableStream 的 pull callback 就可以接收 Server 發送的訊息**。
+
+範例：
