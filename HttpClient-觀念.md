@@ -1,5 +1,6 @@
 # HttpClient
 
+## [HttpClient 和 HttpRequestMessage](https://github.com/daniel-qa/C_Sharp/wiki/HttpClient-%E5%92%8C-HttpRequestMessage)
 
 
 ## HttpClient 和 HttpClientHandler 
