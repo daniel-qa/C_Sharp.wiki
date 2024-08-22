@@ -18,3 +18,7 @@ HttpClient httpClient = new HttpClient();
 HttpResponseMessage response = await httpClient.SendAsync(request);
 ```
 **使用 SendAsync 方法可以发送一个异步的 HTTP 请求，并且可以通过参数配置请求的细节，比如请求的类型（GET、POST 等）和内容（如果是 POST 请求）**。
+
+* **释放资源**：
+
+**HttpClient 实现了 IDisposable 接口，因此应在使用完毕后通过 Dispose() 方法释放资源**。通常建议使用完 HttpClient 后及时释放，或者通过 using 语句块来确保资源正确释放。
