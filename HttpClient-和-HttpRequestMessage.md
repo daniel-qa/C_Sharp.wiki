@@ -21,4 +21,4 @@ HttpResponseMessage response = await httpClient.SendAsync(request);
 
 * **释放资源**：
 
-**HttpClient 实现了 IDisposable 接口，因此应在使用完毕后通过 Dispose() 方法释放资源**。通常建议使用完 HttpClient 后及时释放，或者通过 using 语句块来确保资源正确释放。
+**HttpClient 实现了 IDisposable 接口，因此应在使用完毕后通过 Dispose() 方法释放资源**。通常建议使用完 HttpClient 后及时释放，或**通过 using 语句块来确保资源正确释放**。
