@@ -69,4 +69,4 @@ response.EnsureSuccessStatusCode();
 
 **response.EnsureSuccessStatusCode()**; **确保响应状态码表明请求成功**，否则会**抛出 HttpRequestException**。
 
-综上所述，**HttpClient 和 HttpRequestMessage 是 C# 中用于发送和配置 HTTP 请求的核心组件**，它们能够**方便地与远程服务器通信并处理响应**。
+結論，**HttpClient 和 HttpRequestMessage 是 C# 中用于发送和配置 HTTP 请求的核心组件**，它们能够**方便地与远程服务器通信并处理响应**。
