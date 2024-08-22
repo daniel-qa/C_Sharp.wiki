@@ -6,13 +6,13 @@
 
 以下是关于 HttpClient 的一些重要点：
 
-* 创建实例：
+* **创建实例**：
 
 ```
 HttpClient httpClient = new HttpClient();
 ```
 
-* 发送请求：
+* **发送请求**：
 
 ```
 HttpResponseMessage response = await httpClient.SendAsync(request);
