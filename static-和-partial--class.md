@@ -1,4 +1,4 @@
-# static 和 partial
+# static 和 partial class
 
 ## 靜態類別（static class）
 
