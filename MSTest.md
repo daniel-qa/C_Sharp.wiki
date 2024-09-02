@@ -1,5 +1,10 @@
 # MSTest
 
+
+* [C#单元测试，MsTest的基本使用](https://github.com/daniel-qa/C_Sharp/wiki/C%23%E5%96%AE%E5%85%83%E6%B8%AC%E8%A9%A6%EF%BC%8CMsTest%E7%9A%84%E5%9F%BA%E6%9C%AC%E4%BD%BF%E7%94%A8)
+
+***
+
 [#](https://littlehorseboy.github.io/2020/03/01/2020-csharp-VisualStudio-MSTest/#%E6%96%B0%E5%BB%BA%E4%B8%BB%E6%8E%A7%E5%8F%B0%E6%87%89%E7%94%A8%E7%A8%8B%E5%BC%8F)
 
 
