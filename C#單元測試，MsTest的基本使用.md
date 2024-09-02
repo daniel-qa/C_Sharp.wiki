@@ -25,3 +25,7 @@ C#语言的方法怎么测试。大部分情况，我们的测试方法就是打
 **首先，命名一个A公司的类 ACompany**，及其**制造电池的方法MakeBattery(string V, string shape,string type)**，如下
 
 ![](https://github.com/daniel-qa/C_Sharp/blob/main/PIC/ACompany.png?raw=true)
+
+前言已经介绍单元测试的概念，是针对方法进行测试的，这也是我们创建一个方法进行测试的原因；
+
+此时，**我们在方法内，右键点击，然后选择创建单元测**试
