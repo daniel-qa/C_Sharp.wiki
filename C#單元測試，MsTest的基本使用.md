@@ -21,3 +21,6 @@ C#语言的方法怎么测试。大部分情况，我们的测试方法就是打
 
 ![](https://github.com/daniel-qa/C_Sharp/blob/main/PIC/MstTest.png?raw=true)
 
+我们以一个公司制造电池为例进行单元测试的说明。
+**首先，命名一个A公司的类 ACompany**，及其**制造电池的方法MakeBattery(string V, string shape,string type)**，如下
+
