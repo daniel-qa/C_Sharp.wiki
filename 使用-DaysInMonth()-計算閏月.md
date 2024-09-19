@@ -1,9 +1,10 @@
 # 使用 DaysInMonth() 計算閏月
 
-
-
 [#](https://learn.microsoft.com/zh-tw/dotnet/api/system.datetime.daysinmonth?view=net-8.0#code-try-1)
 
+```
+int daysInJuly = System.DateTime.DaysInMonth(2001, July);
+```
 
 ```
 using System;
