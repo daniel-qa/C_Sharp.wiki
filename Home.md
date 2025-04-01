@@ -1,5 +1,7 @@
 # C SHARP
 
+* [建立並執行簡易的 C# 主控台應用程式 (開始使用 C#，第 2 部分)](https://learn.microsoft.com/zh-tw/training/paths/get-started-c-sharp-part-2/?source=recommendations)
+
 ## {} 的返回數值
 
 * C# {} 插值语法只能返回字符串，不能直接嵌入复杂类型。
