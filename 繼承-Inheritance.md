@@ -17,5 +17,4 @@ namespace TEAMModelOS.SDK.Models
         public Share2() : base() { }
     }
 }
-
 ```
