@@ -1,3 +1,4 @@
+繼承 Inheritance
 
 ```
 namespace TEAMModelOS.SDK.Models
