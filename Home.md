@@ -1,5 +1,20 @@
-# C SHARP
+### JsonElement
 
+JsonElement 不是最終的資料, 而是 一個 JSON 內容的包裝物件
+
+你要用 .GetString()、.GetInt32() 之類的方法，才能變成真正的 C# 型別
+
+| JSON 內容   | 你拿到的          | C# 真正型別         |
+| --------- | ------------- | --------------- |
+| `"hello"` | `JsonElement` | `string`        |
+| `123`     | `JsonElement` | `int`           |
+| `true`    | `JsonElement` | `bool`          |
+| `{}`      | `JsonElement` | 你要自己定義 class 來接 |
+
+
+
+
+***
 * [建立並執行簡易的 C# 主控台應用程式 (開始使用 C#，第 2 部分)](https://learn.microsoft.com/zh-tw/training/paths/get-started-c-sharp-part-2/?source=recommendations)
 
 ## {} 的返回數值
