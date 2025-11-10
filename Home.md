@@ -1,3 +1,18 @@
+
+## 物件導向 OOP	
+ 
+ 繼承 Inheritance
+
+### 類別設計相關	
+
+ Class、屬性 Properties、建構子 Constructor
+
+### 類別擴展方式	
+
+  透過繼承新增欄位 (不修改原類別)
+
+
+***
 ### JsonElement
 
 JsonElement 不是最終的資料, 而是 **一個 JSON 內容的包裝物件**
