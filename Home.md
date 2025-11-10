@@ -1,7 +1,7 @@
 
 ## 物件導向 OOP	
  
- 繼承 Inheritance
+ [繼承 Inheritance](https://github.com/daniel-qa/C_Sharp/wiki/%E7%B9%BC%E6%89%BF-Inheritance)
 
 ### 類別設計相關	
 
