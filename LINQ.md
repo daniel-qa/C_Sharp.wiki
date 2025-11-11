@@ -1,1 +1,76 @@
 LINQ
+
+* 範例
+
+```
+public async Task<IActionResult> FindSharedTeacher(JsonElement request)
+{
+    try
+    {
+        if (!request.TryGetProperty("code", out var code)) return BadRequest();
+        if (!request.TryGetProperty("type", out var type)) return BadRequest();
+        request.TryGetProperty("volumeId", out var volumeId);
+
+        var client = _azureCosmos.GetCosmosClient();
+        var container = client.GetContainer(Constant.TEAMModelOS, "Teacher");
+
+        // 1. 先用 LINQ 取得 Share 資料
+        var query = container
+            .GetItemLinqQueryable<SharedTeacherInfo>(allowSynchronousQueryExecution: false)
+            .Where(x => x.pk == "Share")
+            .Where(x => x.code.Contains($"Share-{type.GetString()}-"))
+            .Where(x => x.issuer == code.GetString())
+            .Where(x => x.volumeId == volumeId.GetString());
+
+        var iterator = query.ToFeedIterator();
+        var shares = new List<SharedTeacherInfo>();
+
+        // 取資料
+        while (iterator.HasMoreResults)
+            shares.AddRange(await iterator.ReadNextAsync());
+
+        // 2. 解析 sharedTeacherId
+        foreach (var s in shares)
+        {
+            s.sharedTeacherId = s.code.StartsWith("Share-share-")
+                ? s.code["Share-share-".Length..]
+                : s.code;
+        }
+
+        // 3. 批次取得所有教師名稱（避免 N+1 查詢）
+        var teacherIds = shares
+            .Select(s => s.sharedTeacherId)
+            .Distinct()
+            .ToList();
+
+        var teacherDict = new Dictionary<string, string>();
+
+        await Parallel.ForEachAsync(teacherIds, async (tid, _) =>
+        {
+            try
+            {
+                var t = await container.ReadItemAsync<Teacher>(tid, new PartitionKey("Base"));
+                teacherDict[tid] = t.Resource.name;
+            }
+            catch
+            {
+                teacherDict[tid] = "查無此教師";
+            }
+        });
+
+        // 4. 填入姓名
+        shares.ForEach(s => s.sharedTeacherName = teacherDict[s.sharedTeacherId]);
+
+        return Ok(new { shares, status = 200 });
+    }
+    catch (Exception ex)
+    {
+        await _dingDing.SendBotMsg(
+            $"OS，{_option.Location}，FindSharedTeacher Error\n{ex.Message}\n{ex.StackTrace}",
+            GroupNames.醍摩豆服務運維群組
+        );
+
+        return Ok(new { status = 404 });
+    }
+}
+```
