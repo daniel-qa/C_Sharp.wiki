@@ -9,6 +9,8 @@ LINQ 查詢 → 告訴門口的守衛你想看什麼條件的資料。
 ```
 **LINQ 查詢就像是「建立一個查詢藍圖」，把你想要的條件先寫好，但 Cosmos DB 還沒真正執行。**
 
+***
+
 * 用 Parallel.ForEachAsync 平行處理教師 ID
 ```
 var client = _azureCosmos.GetCosmosClient();
