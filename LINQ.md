@@ -1,5 +1,33 @@
 LINQ
 
+* 用 Parallel.ForEachAsync 平行處理教師 ID
+```
+var client = _azureCosmos.GetCosmosClient();
+
+await Parallel.ForEachAsync(teacherIds, async (tid, _) =>
+{
+    try
+    {
+        var teacher = await client
+            .GetContainer(Constant.TEAMModelOS, "Teacher")
+            .ReadItemAsync<Teacher>(tid, new PartitionKey("Base"));
+
+        Console.WriteLine($"教師 {tid}：{teacher.Resource.name}");
+    }
+    catch
+    {
+        Console.WriteLine($"教師 {tid} 查無資料");
+    }
+});
+```
+tid → 單筆教師 ID。
+
+_ → CancellationToken，這裡沒用就用 _。
+
+Parallel.ForEachAsync → 自動平行處理集合中的每個元素。
+
+這樣就不用自己手動 Task.WhenAll，程式更簡潔。
+
 * 範例
 
 ```
