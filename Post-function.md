@@ -22,7 +22,6 @@
 [AuthToken(Roles = "teacher,admin")]
 public async Task<IActionResult> To(ShareData request)
 {
-
   ...
 }
 ```
