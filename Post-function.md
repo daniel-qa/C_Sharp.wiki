@@ -1,3 +1,32 @@
+前端呼叫
+
+
+**..\ClientApp\src\api\syllabus.js**
+
+```
+	ShareTree: function (data) {
+		return post('/teacher/share/to', data)
+	},
+```
+
+跑到後端 **To** 處理
+
+**..\Controllers\Both\ShareController.cs**
+
+[Route("teacher/share")]
+
+```
+[ProducesDefaultResponseType]
+[HttpPost("to")]
+[Authorize(Roles = "IES")]
+[AuthToken(Roles = "teacher,admin")]
+public async Task<IActionResult> To(ShareData request)
+{
+
+  ...
+}
+```
+
 C# 的方法名稱在 ASP.NET Core Controller 裡面 大小寫對前端沒有影響
 
 前端呼叫的是 URL /teacher/share/to（小寫 to）
