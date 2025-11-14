@@ -9,8 +9,13 @@ shares = shares
 	.Select(g => g.First())
 	.ToList();
 ```
+LINQ GroupBy 依 key 分組 → 最直覺、最清楚
+
+.First() 確保每組只留一筆 → 你想保留哪筆也可以換 .Last() 或 .OrderBy()
 
 ***
+
+* 基本流程
 
 ```
 連結字串 → 打開 Cosmos DB 的門。
