@@ -1,5 +1,17 @@
 LINQ
 
+* 去重
+
+```
+// 去重：依 sharedTeacherId 分組，只取第一筆
+shares = shares
+	.GroupBy(s => s.sharedTeacherId)
+	.Select(g => g.First())
+	.ToList();
+```
+
+***
+
 ```
 連結字串 → 打開 Cosmos DB 的門。
 
