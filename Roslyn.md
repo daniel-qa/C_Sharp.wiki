@@ -47,6 +47,16 @@ public IActionResult GetSomething()
 
 * 正確修法（任選一個）
 
+```
+catch (Exception ex) {
+	return BadRequest();
+	await _dingDing.SendBotMsg($"评测打包异常{ex.Message}\n{ex.StackTrace}", GroupNames.成都开发測試群組);
+}
+```
+
+
+***
+
 **1. catch 補 return（最簡單）**
 
 ```
