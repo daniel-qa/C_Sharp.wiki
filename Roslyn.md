@@ -49,7 +49,7 @@ public IActionResult GetSomething()
 
 **1. catch 補 return（最簡單）**
 
-``
+```
 catch (Exception ex)
 {
     return BadRequest(ex.Message);
