@@ -13,3 +13,54 @@ ASP.NET / ASP.NET Core → 只是使用 C# 作為程式語言的應用框架，�
 
 * ASP.NET Core：高級工作台套件（直接幫你搭好 HTTP、MVC、API 流程）
 
+***
+
+### 什麼「try + 空 catch」會造成 VS 大爆炸
+
+假設方法長這樣：
+
+```
+public IActionResult GetSomething()
+{
+    try
+    {
+        return Ok("hello");
+    }
+    catch (Exception ex)
+    {
+        // 什麼都沒寫
+    }
+}
+```
+
+因為 catch 裡沒有 return，整個方法對編譯器來說變成：
+
+有些 code path 有回傳
+
+有些 code path 沒回傳
+
+編譯器不知道你到底會不會回傳
+
+**這時候 Roslyn 會「沒辦法正確建立整個語法樹」**
+
+**尤其又遇到 #if !DEBUG 時，整個 analyzer 會直接亂掉 → 噴出完全不相干的錯誤。**
+
+* 正確修法（任選一個）
+
+**1. catch 補 return（最簡單）**
+
+``
+catch (Exception ex)
+{
+    return BadRequest(ex.Message);
+}
+```
+
+**2. catch 裡 throw;（保留堆疊）**
+
+```
+catch
+{
+    throw;
+}
+```
