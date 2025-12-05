@@ -64,3 +64,20 @@ catch
     throw;
 }
 ```
+
+**3. 把錯誤統一移到外面（最乾淨）**
+
+```
+public IActionResult GetSomething()
+{
+    try
+    {
+        // your logic
+        return Ok();
+    }
+    catch (Exception ex)
+    {
+        return BadRequest(ex.Message);
+    }
+}
+```
