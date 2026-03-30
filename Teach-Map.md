@@ -38,7 +38,7 @@ C# 技術分類心智圖
     └─ 擴充類別 (Extension / Decorator)
 
 4. 資料操作與集合處理
-    ├─ [陣列與 List](https://github.com/daniel-qa/C_Sharp/wiki/%E9%99%A3%E5%88%97%E8%88%87-List)
+    ├─ 陣列與 List
     ├─ Dictionary / HashSet / Queue / Stack
     ├─ IEnumerable / IEnumerator
     ├─ LINQ
