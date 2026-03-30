@@ -37,7 +37,7 @@ var taipeiSchools = schIds.Where(id => id.StartsWith("TP")).ToList();
 
 * **使用 Index 存取資料**
 
-不論是 List 還是 Array，存取語法完全相同，都是使用中括號 []：
+**不論是 List 還是 Array，存取語法完全相同，都是使用中括號 []：**
 
 ```
 List<string> schIds = new() { "TP-01", "KH-02", "TC-03" };
