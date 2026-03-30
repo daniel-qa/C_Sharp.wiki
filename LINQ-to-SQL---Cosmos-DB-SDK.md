@@ -24,14 +24,14 @@ await foreach (var item in client
 }
 ```
 
-client.GetContainer(...).GetItemQueryIteratorSql<string>(...)
+**client.GetContainer(...).GetItemQueryIteratorSql<string>(...)**
 
 → 從 Cosmos DB 取得指定 Database (TEAMModelOS) 和 Container (School) 裡的資料。
 
-GetItemQueryIteratorSql<string>(queryText)
+**GetItemQueryIteratorSql<string>(queryText)**
 
 → 使用 SQL 語法查詢 document，並回傳可異步迭代的結果。
 
-await foreach
+**await foreach**
 
 → 逐筆取得查詢結果（非同步操作，避免阻塞）。
