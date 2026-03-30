@@ -1,7 +1,6 @@
-LINQ to SQL / Cosmos DB SDK
 
 
-* Cosmos  SQL 取得資料
+* **Cosmos DB 取得資料**
 
 ```
 ///取得效期中的配額授權
