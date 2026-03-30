@@ -1,5 +1,6 @@
 [#](https://learn.microsoft.com/zh-tw/dotnet/api/system.collections.generic.list-1?view=net-8.0)
 
+**List<T> 在記憶體中就像一個可以自動伸縮的置物櫃，這與固定大小的「陣列」不同：**
 
 * List Ex
 
