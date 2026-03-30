@@ -6,4 +6,4 @@
 
 9 .資料庫與持久化
 
-    └─ [LINQ to SQL / Cosmos DB SDK](https://github.com/daniel-qa/C_Sharp/wiki/LINQ-to-SQL---Cosmos-DB-SDK)
+    └─ [LINQ to SQL,Cosmos DB SDK](https://github.com/daniel-qa/C_Sharp/wiki/LINQ-to-SQL---Cosmos-DB-SDK)
