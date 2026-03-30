@@ -34,3 +34,20 @@ if (schIds.Contains("TP-01"))
 // 找出所有以 "TP" 開頭的 ID
 var taipeiSchools = schIds.Where(id => id.StartsWith("TP")).ToList();
 ```
+
+* **使用 Index 存取資料**
+
+不論是 List 還是 Array，存取語法完全相同，都是使用中括號 []：
+
+```
+List<string> schIds = new() { "TP-01", "KH-02", "TC-03" };
+
+// 讀取第一個元素 (Index 0)
+string firstSchool = schIds[0]; // 結果: "TP-01"
+
+// 修改第二個元素 (Index 1)
+schIds[1] = "KH-99"; 
+
+// 取得最後一個元素 (C# 8.0+ 語法糖)
+string lastSchool = schIds[^1];
+```
