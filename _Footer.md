@@ -1,3 +1,6 @@
+
+* [Teach Map 2](https://github.com/daniel-qa/C_Sharp/wiki/Teach-Map-2)
+
 * [Teach Map](https://github.com/daniel-qa/C_Sharp/wiki/Teach-Map)
 
 * [觀念](https://github.com/daniel-qa/C_Sharp/wiki/%E8%A7%80%E5%BF%B5)
