@@ -1,6 +1,8 @@
 [#](https://learn.microsoft.com/zh-tw/dotnet/api/system.collections.generic.list-1?view=net-8.0)
 
 
+* 創建每間學校的專屬資料
+
 ```
 List<WeeklyReport> weeklyReports = new List<WeeklyReport>();
 
