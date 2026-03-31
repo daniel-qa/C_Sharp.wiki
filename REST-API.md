@@ -1,5 +1,5 @@
 
-* 先轉 DTO（Response Model）再回傳
+* **DTO（Response Model）**
 
 不要直接回傳這個型別
 
@@ -7,7 +7,7 @@
 Dictionary<string, List<(string tmid, string email)>>
 ```
 
-👉 請轉成 DTO（Response Model）再回傳
+👉 **請轉成 DTO（Response Model）再回傳**
 
 
 正確做法（RESTful API 標準）
