@@ -1,4 +1,50 @@
 
+* 先轉 DTO（Response Model）再回傳
+
+不要直接回傳這個型別
+
+```
+Dictionary<string, List<(string tmid, string email)>>
+```
+
+👉 請轉成 DTO（Response Model）再回傳
+
+
+正確做法（RESTful API 標準）
+
+👉 定義 Response DTO
+
+🧱 Step 1：定義 Model
+
+```
+public class SchoolAdminResponse
+{
+    public string schoolId { get; set; }
+    public List<AdminInfo> admins { get; set; }
+}
+
+public class AdminInfo
+{
+    public string tmid { get; set; }
+    public string email { get; set; }
+}
+```
+Step 2：轉換資料（重點🔥）
+```
+var result = schoolAdminInfo.Select(kvp => new SchoolAdminResponse
+{
+    schoolId = kvp.Key,
+    admins = kvp.Value.Select(x => new AdminInfo
+    {
+        tmid = x.tmid,
+        email = x.email
+    }).ToList()
+}).ToList();
+```
+
+
+***
+
 * **return Ok(obj)**
 
 底層其實做了類似：
