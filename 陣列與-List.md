@@ -17,6 +17,17 @@ foreach (var schId in schIds)
 ```
 
 
+```
+// 週報資料欄位
+internal class WeeklyReport
+{
+    public string id { get; set; }           // 學校 id
+    public string name { get; set; }         // 學校名稱
+
+    // 每日平均數據
+    public double averageTeachersPerDay { get; set; }
+```
+
 ***
 
 
