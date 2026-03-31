@@ -42,6 +42,14 @@ var result = schoolAdminInfo.Select(kvp => new SchoolAdminResponse
 }).ToList();
 ```
 
+屬性設定
+```
+tmid = x.tmid,
+email = x.email
+```
+是在告訴 C#：
+
+**「建立一個新的 AdminInfo 物件，然後把它的屬性 tmid 設成 x.tmid，email 設成 x.email」**
 
 ***
 
