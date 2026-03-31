@@ -1,6 +1,8 @@
 
 * **DTO（Response Model）**
 
+DTO = Data Transfer Object
+
 不要直接回傳這個型別
 
 ```
