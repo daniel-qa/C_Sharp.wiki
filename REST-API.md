@@ -14,7 +14,7 @@ Dictionary<string, List<(string tmid, string email)>>
 
 👉 定義 Response DTO
 
-🧱 Step 1：定義 Model
+Step 1：定義 Model
 
 ```
 public class SchoolAdminResponse
