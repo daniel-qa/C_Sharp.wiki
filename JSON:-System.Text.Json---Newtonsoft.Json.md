@@ -1,1 +1,8 @@
-JSON: System.Text.Json / Newtonsoft.Json
+```
+{ "weeklyReport": { 
+	"school": { "id": "habook",
+	"name": "Habook School",
+	"city": "Taipei" } 
+  }
+}
+```
