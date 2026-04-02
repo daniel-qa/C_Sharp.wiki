@@ -41,8 +41,9 @@ Console.WriteLine(json);
 
 重點
 
-✔ 這才是真 JSON
-❗ 但「型別是 string」
+**✔ 這才是真 JSON**
+
+**❗ 但「型別是 string」**
 
 ***
 
