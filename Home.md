@@ -1,8 +1,3 @@
-
-## 網路與 API
-
-[Post function](https://github.com/daniel-qa/C_Sharp/wiki/Post-function)
-
 ## 資料操作與集合處理
 
  [LINQ](https://github.com/daniel-qa/C_Sharp/wiki/LINQ)
