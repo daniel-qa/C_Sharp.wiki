@@ -1,3 +1,27 @@
+* 1. {} 字串插值的本質
+
+```
+var obj = new { Name = "Tom", Age = 18 };
+
+var result = $"User: {obj}";
+Console.WriteLine(result);
+```
+
+👉 輸出：
+
+```
+User: { Name = Tom, Age = 18 }
+```
+
+重點
+{obj} 其實等同：
+
+```
+obj.ToString()
+```
+**不是 JSON！只是 C# 預設字串**
+
+***
 
 ## {} 的返回數值
 
