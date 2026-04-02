@@ -2,7 +2,7 @@
 
 來看三種「都是 string」但本質不同的東西👇
 
-* **1️⃣ ToString（描述字串）**
+### 1️⃣ ToString（描述字串）
 
 ```
 var obj = new { Name = "Tom" };
@@ -18,7 +18,7 @@ obj.ToString();
 
 **❌ 不是標準格式（不能解析）**
 
-* **2️⃣ JSON（結構化字串）**
+### 2️⃣ JSON（結構化字串）
 
 
 ```
@@ -35,7 +35,7 @@ JsonSerializer.Serialize(obj);
 
 **✔ 有結構、可反序列化**
 
-* **3️⃣ 純文字**
+### 3️⃣ 純文字
 
 ```
 "Hello World"
