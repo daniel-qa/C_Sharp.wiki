@@ -9,6 +9,43 @@ AND ARRAY_CONTAINS(c.roles, 'admin')
 ```
 
 ***
+* **Task.WhenAll**
+```
+// 取得每間學校的校級管理員
+// 使用 ConcurrentDictionary 確保執行緒安全
+var schoolAdminTmids = new ConcurrentDictionary<string, List<string>>();
+
+// 1. 建立所有 Task 的清單
+var tasks = schIds.Select(async schId =>
+{
+    List<string> adminTmids = new List<string>();
+    string querySql = "SELECT value(c.id) FROM c join A1 in c.roles where A1 in ('admin')";
+    
+    // 這裡維持原有的單分區精確查詢
+    var iterator = client.GetContainer(Constant.TEAMModelOS, Constant.School)
+        .GetItemQueryIterator<string>(
+            queryText: querySql, 
+            requestOptions: new QueryRequestOptions { PartitionKey = new PartitionKey($"Teacher-{schId}") }
+        );
+
+    while (iterator.HasMoreResults)
+    {
+        var response = await iterator.ReadNextAsync();
+        adminTmids.AddRange(response);
+    }
+
+    if (adminTmids.Any())
+    {
+        schoolAdminTmids[schId] = adminTmids;
+    }
+});
+
+// 2. 同時併發發送所有請求
+await Task.WhenAll(tasks);
+```
+
+
+***
 
 * **Cosmos DB Fan-out 的場景**
 
