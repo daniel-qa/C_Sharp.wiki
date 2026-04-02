@@ -1,6 +1,28 @@
 [#](https://learn.microsoft.com/zh-tw/dotnet/api/system.collections.generic.list-1?view=net-8.0)
 
 
+##  陣列與 List
+
+   ### Dictionary / HashSet / Queue / Stack
+
+   ### IEnumerable / IEnumerator
+
+   ###  LINQ
+
+    * LINQ to Objects
+
+    * LINQ to SQL / EF Core
+
+    * LINQ to Cosmos DB
+
+    * 常用操作: Select, Where, OrderBy, GroupBy, Join
+
+   ### 泛型 Generic Collection: List<T>, Dictionary<TKey,TValue>
+
+
+
+***
+
 * 創建每間學校的專屬資料
 
 ```
