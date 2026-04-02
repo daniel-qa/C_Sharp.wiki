@@ -35,3 +35,5 @@ return new HttpResponse
     Body = json
 };
 ```
+
+**JsonSerializer.Serialize(obj) 回傳的就是 string 型別**
