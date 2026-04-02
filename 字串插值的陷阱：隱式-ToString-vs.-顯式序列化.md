@@ -35,6 +35,15 @@ JsonSerializer.Serialize(obj);
 
 **✔ 有結構、可反序列化**
 
+* **3️⃣ 純文字**
+
+```
+"Hello World"
+```
+**✔ 是 string**
+
+**❌ 沒結構**
+
 ***
 
 * **1 . {} 字串插值的本質**
