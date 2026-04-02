@@ -27,9 +27,8 @@ var tasks = schIds.Select(async schId =>
 {
     // 查詢單分區的 Cosmos DB
 });
-```
 await Task.WhenAll(tasks);
-
+```
 步驟拆解：
 
 ```
