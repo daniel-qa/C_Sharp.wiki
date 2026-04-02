@@ -1,7 +1,7 @@
 
-* **資料序列化 + Web API 回傳流程」的應用案例** 
+* **資料序列化 + Web API 回傳流程」應用案例** 
 
-[return Ok(obj)](https://github.com/daniel-qa/C_Sharp/wiki/return-Ok(obj))
+> [return Ok(obj)](https://github.com/daniel-qa/C_Sharp/wiki/return-Ok(obj))
 
 * 基本設計
 
