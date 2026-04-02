@@ -1,1 +1,1 @@
-MVC / MVVM / Clean Architecture
+* [Post function](https://github.com/daniel-qa/C_Sharp/wiki/Post-function)
