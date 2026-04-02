@@ -23,7 +23,7 @@
 **👉 框架（Formatter）才負責序列化與輸出**
 
 
-### return Ok(obj) 等同於下面
+### return Ok(obj) 等同於
 
 ```
 var json = JsonSerializer.Serialize(obj);
