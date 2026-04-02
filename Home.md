@@ -2,11 +2,6 @@
 
  [LINQ](https://github.com/daniel-qa/C_Sharp/wiki/LINQ)
 
-## 物件導向 OOP	
- 
- [繼承 Inheritance](https://github.com/daniel-qa/C_Sharp/wiki/%E7%B9%BC%E6%89%BF-Inheritance)
-
-
 
 
 
