@@ -3,21 +3,21 @@
 
 ##  陣列與 List
 
-   ### Dictionary / HashSet / Queue / Stack
+### Dictionary / HashSet / Queue / Stack
 
-   ### IEnumerable / IEnumerator
+### IEnumerable / IEnumerator
 
-   ###  LINQ
+###  LINQ
 
-    * LINQ to Objects
+* LINQ to Objects
 
-    * LINQ to SQL / EF Core
+* LINQ to SQL / EF Core
 
-    * LINQ to Cosmos DB
+* [LINQ to Cosmos DB](https://github.com/daniel-qa/C_Sharp/wiki/LINQ-to-Cosmos-DB)
 
-    * 常用操作: Select, Where, OrderBy, GroupBy, Join
+* 常用操作: Select, Where, OrderBy, GroupBy, Join
 
-   ### 泛型 Generic Collection: List<T>, Dictionary<TKey,TValue>
+### 泛型 Generic Collection: List<T>, Dictionary<TKey,TValue>
 
 
 
