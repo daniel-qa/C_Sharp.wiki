@@ -7,7 +7,18 @@ FROM c
 WHERE c.schoolId IN ('school001','school002','school003')
 AND ARRAY_CONTAINS(c.roles, 'admin')
 ```
-
+* Task.WhenAll 的本質
+```
+await Task.WhenAll(tasks);
+功能：同時等待多個非同步 Task 完成。
+輸入：一個 IEnumerable<Task>，也就是你事先建立好的多個非同步工作。
+```
+效果：
+```
+併發執行：所有 Task 同時發送，不是逐一等待。
+等待完成：直到所有 Task 完成後才繼續程式流程。
+例外聚合：如果其中任何一個 Task 發生例外，Task.WhenAll 會把所有例外收集成 AggregateException 並拋出。
+```
 ***
 * **Task.WhenAll**
 ```
