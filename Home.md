@@ -11,13 +11,7 @@
  
  [繼承 Inheritance](https://github.com/daniel-qa/C_Sharp/wiki/%E7%B9%BC%E6%89%BF-Inheritance)
 
-### 類別設計相關	
 
- Class、屬性 Properties、建構子 Constructor
-
-### 類別擴展方式	
-
-  透過繼承新增欄位 (不修改原類別)
 
 
 
