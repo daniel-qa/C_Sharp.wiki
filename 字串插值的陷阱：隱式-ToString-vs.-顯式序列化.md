@@ -91,54 +91,6 @@ obj.ToString()
 ✅ ToString() → 回傳 string（沒錯）
 ❗ 但只是「描述」，不是「資料格式」
 
-***
-
-* **1 . {} 字串插值的本質**
-
-```
-var obj = new { Name = "Tom", Age = 18 };
-
-var result = $"User: {obj}";
-Console.WriteLine(result);
-```
-
-👉 輸出：
-
-```
-User: { Name = Tom, Age = 18 }
-```
-
-重點
-{obj} 其實等同：
-
-```
-obj.ToString()
-```
-**不是 JSON！只是 C# 預設字串**
-
-* **2 . 用 JsonSerializer.Serialize**
-
-```
-using System.Text.Json;
-
-var obj = new { Name = "Tom", Age = 18 };
-
-var json = JsonSerializer.Serialize(obj);
-
-Console.WriteLine(json);
-```
-
-👉 輸出：
-
-```
-{"Name":"Tom","Age":18}
-```
-
-重點
-
-**✔ 這才是真 JSON**
-
-**❗ 但「型別是 string」**
 
 ***
 
