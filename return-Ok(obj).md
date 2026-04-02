@@ -21,3 +21,17 @@
 **Ok(obj) 不負責格式**
 
 **👉 框架（Formatter）才負責序列化與輸出**
+
+
+### 相當等同於下面
+
+```
+var json = JsonSerializer.Serialize(obj);
+
+return new HttpResponse
+{
+    StatusCode = 200,
+    ContentType = "application/json",
+    Body = json
+};
+```
