@@ -21,6 +21,25 @@ await Task.WhenAll(tasks);
 等待完成：直到所有 Task 完成後才繼續程式流程。
 例外聚合：如果其中任何一個 Task 發生例外，Task.WhenAll 會把所有例外收集成 AggregateException 並拋出。
 ```
+
+```
+var tasks = schIds.Select(async schId =>
+{
+    // 查詢單分區的 Cosmos DB
+});
+```
+await Task.WhenAll(tasks);
+
+步驟拆解：
+
+```
+schIds.Select(...)：對每個學校建立一個 非同步 Task，查詢該學校管理員。
+這些 Task 立刻「準備就緒」，但還沒執行完。
+await Task.WhenAll(tasks)：
+所有 Task 同時開始 Cosmos DB 查詢
+避免傳統「for-loop await」逐一查詢 → 節省總等待時間
+完成後，schoolAdminTmids 字典已經包含所有學校的結果
+```
 ***
 * **Task.WhenAll**
 ```
