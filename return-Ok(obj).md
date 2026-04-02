@@ -10,9 +10,9 @@
 
 👉 Content Negotiation（內容協商）
 
-根據 request 的：
+**根據 request 的：**
 
-Accept: application/json / application/xml
+**Accept: application/json / application/xml**
 
 👉 選擇對應格式輸出
 
