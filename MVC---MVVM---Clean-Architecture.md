@@ -1,0 +1,1 @@
+MVC / MVVM / Clean Architecture
