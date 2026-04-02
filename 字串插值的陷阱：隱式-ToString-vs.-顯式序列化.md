@@ -7,4 +7,4 @@
 
 如果 {} 内部的表达式是一个对象，它会**自动调用 ToString() 方法**。
 
-✅ 要传递数组，应该用 WithParameter，而不是 JsonSerializer.Serialize。
+✅ 要傳遞數組，应该用 WithParameter，而不是 JsonSerializer.Serialize。
