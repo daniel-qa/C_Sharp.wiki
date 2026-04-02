@@ -1,4 +1,5 @@
 
+* 用 IN 取得多筆符合條件資料
 
 ```
 SELECT c.id, c.schoolId 
