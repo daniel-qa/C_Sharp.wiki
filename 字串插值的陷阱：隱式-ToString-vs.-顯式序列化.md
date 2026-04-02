@@ -1,4 +1,4 @@
-* 1 . {} 字串插值的本質
+* **1 . {} 字串插值的本質**
 
 ```
 var obj = new { Name = "Tom", Age = 18 };
@@ -21,7 +21,7 @@ obj.ToString()
 ```
 **不是 JSON！只是 C# 預設字串**
 
-* 2. 用 JsonSerializer.Serialize
+* **2 . 用 JsonSerializer.Serialize**
 
 ```
 using System.Text.Json;
