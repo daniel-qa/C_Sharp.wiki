@@ -1,11 +1,3 @@
-## 資料操作與集合處理
-
- [LINQ](https://github.com/daniel-qa/C_Sharp/wiki/LINQ)
-
-
-
-
-***
 * [建立並執行簡易的 C# 主控台應用程式 (開始使用 C#，第 2 部分)](https://learn.microsoft.com/zh-tw/training/paths/get-started-c-sharp-part-2/?source=recommendations)
 
 ## {} 的返回數值
