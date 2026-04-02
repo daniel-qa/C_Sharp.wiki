@@ -17,4 +17,9 @@
 **9 .資料庫與持久化**
 
 
+**10. 設計模式與架構**
+
+ * [MVC / MVVM / Clean Architecture](https://github.com/daniel-qa/C_Sharp/wiki/MVC---MVVM---Clean-Architecture)
+
+
   * [LINQ to SQL,Cosmos DB SDK](https://github.com/daniel-qa/C_Sharp/wiki/LINQ-to-SQL---Cosmos-DB-SDK)
