@@ -17,7 +17,7 @@ IEnumerable<int> AllNumbers() {
 
 **為什麼一個看起來是「死迴圈 (while(true))」的程式碼不會讓系統崩潰？關鍵在於 yield return 徹底改變了函式的執行模式。**
 
-* 1. 它是「暫停」而不是「執行到底」
+* 1 . 它是「暫停」而不是「執行到底」
 
 ```
 傳統的函式（回傳 List）像是一口氣跑完的馬拉松；但帶有 yield return 的 IEnumerable 像是一場**「紅綠燈遊戲」**：
