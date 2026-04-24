@@ -11,9 +11,10 @@ IEnumerable<int> AllNumbers() {
 ```
 
 ```
-// 雖然是無窮，但我只要前三個，所以程式不會當機
-var top3 = AllNumbers().Take(3);
-```
+雖然是無窮，但我只要前三個，所以程式不會當機
+
+**var top3 = AllNumbers().Take(3);**
+
 
 ***
 
