@@ -1,5 +1,37 @@
 LINQ 是用來統一、簡化、強型別地操作各種資料來源。
 
+它到底解決了哪些問題？
+1️⃣ 資料處理寫法太亂（for / if 地獄）
+
+❌ 傳統寫法
+```
+var result = new List<int>();
+foreach (var n in numbers)
+{
+    if (n > 10)
+    {
+        result.Add(n * 2);
+    }
+}
+``
+👉 問題：
+
+可讀性差
+
+邏輯分散
+
+很難一眼看出「你到底在幹嘛」
+
+✅ LINQ
+
+```
+var result = numbers
+    .Where(n => n > 10)
+    .Select(n => n * 2);
+```
+👉 直接變成：
+
+過濾 → 轉換
 
 ***
 LINQ to Objects 是什麼
