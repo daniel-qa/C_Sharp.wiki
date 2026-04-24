@@ -13,7 +13,7 @@ foreach (var n in numbers)
         result.Add(n * 2);
     }
 }
-``
+```
 👉 問題：
 
 可讀性差
