@@ -8,7 +8,7 @@
 
   * [陣列與 List](https://github.com/daniel-qa/C_Sharp/wiki/%E9%99%A3%E5%88%97%E8%88%87-List)
  
-  * [LINQ](https://github.com/daniel-qa/C_Sharp/wiki/LINQ)
+  * [LINQ](https://github.com/daniel-qa/C_Sharp/wiki/LINQ-%E7%94%A8%E6%B3%95)
   
 **7. 檔案與資料序列化**
 
