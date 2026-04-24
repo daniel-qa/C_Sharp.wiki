@@ -33,3 +33,32 @@ List<int> result = evenNumbers.Take(2).ToList();
 
 // 結論：為了拿 2 筆資料，你浪費空間存了 50 萬筆暫存資料。
 ```
+
+* **2. 使用 IEnumerable<int> (Vibe Coding 推薦做法)**
+
+這就像是在設定一連串的「濾網」，資料只有在最後一刻才會流過濾網。
+
+```
+C#
+// 模擬 100 萬筆數據
+IEnumerable<int> numbers = Enumerable.Range(1, 1000000);
+
+// 這行執行時，程式「什麼都沒做」，只是疊加了兩個濾網：
+// 濾網 A (Where): 只要偶數
+// 濾網 B (Take): 只要前兩個
+var query = numbers.Where(n => n % 2 == 0).Take(2);
+
+// 直到這行 foreach，數據才開始「流動」
+foreach (var item in query) 
+{
+    Console.WriteLine(item);
+}
+```
+
+```
+// 實際執行的過程：
+// 1 -> 濾網 A (丟棄)
+// 2 -> 濾網 A (過關) -> 濾網 B (收下第 1 個)
+// 3 -> 濾網 A (丟棄)
+// 4 -> 濾網 A (過關) -> 濾網 B (收下第 2 個) -> 結束！
+```
