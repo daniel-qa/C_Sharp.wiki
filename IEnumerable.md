@@ -20,7 +20,7 @@ IEnumerable<int> AllNumbers() {
 * 1 . 它是「暫停」而不是「執行到底」
 
 ```
-傳統的函式（回傳 List）像是一口氣跑完的馬拉松；但帶有 yield return 的 IEnumerable 像是一場**「紅綠燈遊戲」**：
+傳統的函式（回傳 List）像是一口氣跑完的馬拉松；但帶有 yield return 的 IEnumerable 像是一場「紅綠燈遊戲」：
 
 當你呼叫 AllNumbers() 時，它其實連一行程式碼都還沒跑。它只是回傳一個「產生器物件」。
 
