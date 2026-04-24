@@ -1,3 +1,22 @@
+
+IEnumerable（序列），你可以寫出像這樣的代碼：
+
+```
+C#
+// 這是一個「無窮序列」
+IEnumerable<int> AllNumbers() {
+    int i = 0;
+    while(true) yield return i++;
+}
+```
+
+```
+// 雖然是無窮，但我只要前三個，所以程式不會當機
+var top3 = AllNumbers().Take(3);
+```
+
+***
+
 ### 1. 物理上的差異 (實體 vs. 邏輯)
 
 * 陣列 (Array)：
