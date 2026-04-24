@@ -1,4 +1,4 @@
-* **IEnumerable 與 Array 的差異**
+* **IEnumerable 與 Array 的存取差異**
 
 
 | 特性       | 陣列 (Array / int[])                              | 序列 (IEnumerable<T>)                                  |
