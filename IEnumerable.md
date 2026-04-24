@@ -38,7 +38,7 @@ IEnumerable<int> AllNumbers() {
 
 ### 1. 物理上的差異 (實體 vs. 邏輯)
 
-* 陣列 (Array)：
+* **陣列 (Array)：**
 
 **是一個實體容器。**
 
