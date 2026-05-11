@@ -81,3 +81,12 @@
 
 
   * [LINQ to SQL,Cosmos DB SDK](https://github.com/daniel-qa/C_Sharp/wiki/LINQ-to-SQL---Cosmos-DB-SDK)
+
+## 11. 工具與測試
+
+```
+    ├─ Logging: ILogger / Serilog / NLog
+    ├─ 單元測試: xUnit / NUnit / MSTest
+    ├─ 反射 Reflection
+    └─ Attribute / Annotation
+```
