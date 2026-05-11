@@ -83,4 +83,4 @@ schema-less
 
 **schema-flexible**
 
-而不是 truly schema-less。
+**而不是 truly schema-less。**
