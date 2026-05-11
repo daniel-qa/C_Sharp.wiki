@@ -1,3 +1,11 @@
+
+直接在物件新增欄位，在寫入資料庫時，就可以新增資料欄位
+```
+ exerciseItem.isZhuyin = !!this.$refs.single.stemEditor.isZhuyinFont
+```
+
+***
+
 * **schema-less 的真正含義層次**
 
 | 說法 | 意思 |
