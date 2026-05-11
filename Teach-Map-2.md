@@ -68,17 +68,16 @@
     └─ LINQ to SQL / Cosmos DB SDK
     └─ Cosmos DB
         ├─ Cosmos DB SDK
-```
-
-        * [Schema-less](https://github.com/daniel-qa/C_Sharp/wiki/Schema%E2%80%90less)
-
-```
         ├─ Partition Key
         ├─ RU
         ├─ Consistency Level
         ├─ Automatic Indexing
         └─ LINQ to Cosmos DB
 ```
+### Cosmos DB
+
+* [Schema-less](https://github.com/daniel-qa/C_Sharp/wiki/Schema%E2%80%90less)
+
 ## 10. 設計模式與架構
 
  * [MVC / MVVM / Clean Architecture](https://github.com/daniel-qa/C_Sharp/wiki/MVC---MVVM---Clean-Architecture)
