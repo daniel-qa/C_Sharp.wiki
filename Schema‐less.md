@@ -47,3 +47,40 @@ Cosmos DB 是存 JSON document：
 因為：
 
 **Cosmos DB 不強制 document 結構一致**
+
+所以：
+
+schema-less
+
+真正意思是：
+
+**「資料庫不預先強制欄位結構」**
+
+不是：
+
+完全沒有 schema
+
+這點很重要。
+
+因為實際上：
+
+**每筆 JSON 還是有自己的 schema：**
+
+```
+{
+  "name": "Tom",
+  "age": 18
+}
+```
+
+只是：
+
+**schema 由資料本身決定**
+
+**不是 DB 強制定義。**
+
+所以很多人會更精準說：
+
+**schema-flexible**
+
+而不是 truly schema-less。
