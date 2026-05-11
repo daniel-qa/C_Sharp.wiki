@@ -1,4 +1,4 @@
-Cosmos DB 不要求固定資料結構（schema）
+**Cosmos DB 不要求固定資料結構（schema）**
 
 也就是：
 
