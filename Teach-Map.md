@@ -78,7 +78,7 @@ C# 技術分類心智圖
     └─ LINQ to SQL / Cosmos DB SDK
     └─ Cosmos DB
         ├─ Cosmos DB SDK
-        ├─ [Schema-less](https://github.com/daniel-qa/C_Sharp/wiki/Schema%E2%80%90less)
+        ├─ Schema-less
         ├─ Partition Key
         ├─ RU
         ├─ Consistency Level
