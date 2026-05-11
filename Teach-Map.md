@@ -76,6 +76,14 @@ C# 技術分類心智圖
     ├─ Entity Framework Core
     ├─ Dapper
     └─ LINQ to SQL / Cosmos DB SDK
+    └─ Cosmos DB
+        ├─ Cosmos DB SDK
+        ├─ Schema-less
+        ├─ Partition Key
+        ├─ RU
+        ├─ Consistency Level
+        ├─ Automatic Indexing
+        └─ LINQ to Cosmos DB
 
 10. 設計模式與架構
     ├─ Singleton / Factory / Repository
