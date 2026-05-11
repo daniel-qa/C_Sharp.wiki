@@ -75,7 +75,7 @@
         ├─ Automatic Indexing
         └─ LINQ to Cosmos DB
 ```
-## 10. 設計模式與架構**
+## 10. 設計模式與架構
 
  * [MVC / MVVM / Clean Architecture](https://github.com/daniel-qa/C_Sharp/wiki/MVC---MVVM---Clean-Architecture)
 
