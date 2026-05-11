@@ -30,7 +30,24 @@
   * [陣列與 List](https://github.com/daniel-qa/C_Sharp/wiki/%E9%99%A3%E5%88%97%E8%88%87-List)
  
   * [LINQ](https://github.com/daniel-qa/C_Sharp/wiki/LINQ-%E7%94%A8%E6%B3%95)
-  
+
+## 5. 異步與多執行緒
+
+```
+    ├─ async / await
+    ├─ Task / Task<T>
+    ├─ Thread / ThreadPool / Parallel
+    └─ CancellationToken
+```
+
+##　6. 例外與錯誤處理
+
+```
+    ├─ try / catch / finally
+    ├─ throw / throw new
+    └─ 自訂 Exception 
+```
+
 ## **7. 檔案與資料序列化**
 
  * [JSON: System.Text.Json / Newtonsoft.Json](https://github.com/daniel-qa/C_Sharp/wiki/JSON:-System.Text.Json---Newtonsoft.Json)
