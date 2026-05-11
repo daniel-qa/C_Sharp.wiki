@@ -10,3 +10,40 @@ ALTER TABLE
 migration
 ```
 才能存資料。
+
+
+## Cosmos DB（Document Database）
+
+Cosmos DB 是存 JSON document：
+
+```
+{
+  "id": "1",
+  "name": "Tom"
+}
+```
+下一筆可以：
+
+```
+{
+  "id": "2",
+  "name": "Mary",
+  "isZhuyin": true
+}
+```
+
+甚至：
+
+```
+{
+  "id": "3",
+  "title": "國文",
+  "tags": ["注音", "教育"]
+}
+```
+
+全部都合法。
+
+因為：
+
+**Cosmos DB 不強制 document 結構一致**
