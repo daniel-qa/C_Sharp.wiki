@@ -1,3 +1,13 @@
+* **schema-less 的真正含義層次**
+
+| 說法 | 意思 |
+|------|------|
+| schema-less | DB 不預先強制欄位結構 |
+| schema-flexible | 每筆資料可以有不同結構 |
+| schema-on-read | schema 在讀取時由應用程式解釋，而非寫入時強制 |
+
+***
+
 **Cosmos DB 不要求固定資料結構（schema）**
 
 也就是：
