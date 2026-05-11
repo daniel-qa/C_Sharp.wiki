@@ -40,7 +40,7 @@
     └─ CancellationToken
 ```
 
-##　6. 例外與錯誤處理
+## 6. 例外與錯誤處理
 
 ```
     ├─ try / catch / finally
