@@ -2,6 +2,24 @@
 * **.NET Skill Tree**
 
 ## [**1. 語言基礎**](https://github.com/daniel-qa/C_Sharp/wiki/1.-%E8%AA%9E%E8%A8%80%E5%9F%BA%E7%A4%8E)
+
+## 2. 物件導向 OOP
+
+```
+    ├─ 類別與物件: class, struct, record
+    ├─ 封裝
+    │   ├─ 屬性 Properties
+    │   └─ 方法 Methods
+    ├─ 繼承與多型
+    │   ├─ Inheritance
+    │   ├─ virtual / override / abstract
+    │   └─ interface
+    ├─ 建構子與析構子: constructor / destructor
+    └─ 事件與委派
+        ├─ delegate
+        ├─ event
+        └─ Lambda expressions (=>)
+```
     
 ## **3. 類別設計相關**
 
