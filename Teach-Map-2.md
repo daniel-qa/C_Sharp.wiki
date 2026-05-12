@@ -61,6 +61,36 @@
 
 * [Cosmos DB 實戰：LINQ 查詢與平行處理優化](https://github.com/daniel-qa/C_Sharp/wiki/Cosmos-DB-%E5%AF%A6%E6%88%B0%EF%BC%9ALINQ-%E6%9F%A5%E8%A9%A2%E8%88%87%E5%B9%B3%E8%A1%8C%E8%99%95%E7%90%86%E5%84%AA%E5%8C%96)
 
+
+### ORM / DB Access
+
+```
+ADO.NET
+Entity Framework Core
+Dapper
+LINQ to SQL
+```
+### Cosmos DB（拆兩層）
+
+* * 基礎操作層
+
+```
+SDK CRUD
+Document model
+LINQ query
+```
+** 架構設計層 ⭐（關鍵）
+
+```
+Partition Key
+RU cost model
+Consistency level
+Indexing policy
+Change Feed
+Query pattern design
+```
+***
+
 ### Cosmos DB
 
 * [Schema-less](https://github.com/daniel-qa/C_Sharp/wiki/Schema%E2%80%90less)
