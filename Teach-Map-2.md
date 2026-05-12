@@ -3,6 +3,29 @@
 
 ## [1. 語言基礎](https://github.com/daniel-qa/C_Sharp/wiki/1.-%E8%AA%9E%E8%A8%80%E5%9F%BA%E7%A4%8E)
 
+### 型別系統
+
+* * **值型別: int, double, bool, struct**
+
+* * **參考型別: class, interface, string, object**
+
+### 變數與常數
+* * **控制流程**
+* * * **條件判斷: if, switch**
+
+* * * * **迴圈: for, foreach, while, do-while**
+
+* * * * **跳轉: break, continue, return, goto**
+
+### 運算子
+
+* * **算術、比較、邏輯**
+
+* * * **位元運算**
+
+* * **null-coalescing (??) 等**
+
+
 ## 2. 物件導向 OOP
 
 
