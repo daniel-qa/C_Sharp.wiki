@@ -79,7 +79,7 @@ SDK CRUD
 Document model
 LINQ query
 ```
-** 架構設計層 ⭐（關鍵）
+* * 架構設計層 ⭐（關鍵）
 
 ```
 Partition Key
