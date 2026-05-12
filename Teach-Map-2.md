@@ -6,29 +6,32 @@
 ## 2. 物件導向 OOP
 
 
-    ### 類別與物件: class, struct, record
+### 類別與物件: class, struct, record
 
-    ### 封裝
+### 封裝
 
-    * * **屬性 Properties**
+* * **屬性 Properties**
 
-    * * **方法 Methods**
+* * **方法 Methods**
 
-    ### 繼承與多型
+### 繼承與多型
 
-    * * **Inheritance**
+* * **Inheritance**
 
-    * * **virtual / override / abstract**
+* * **virtual / override / abstract**
 
-    * * **interface**
+* * **interface**
 
-    ### 建構子與析構子: constructor / destructor
+### 建構子與析構子: constructor / destructor
 
-    ### 事件與委派
-        ├─ delegate
-        ├─ event
-        └─ Lambda expressions (=>)
-```
+### 事件與委派
+
+* * **delegate**
+
+* * **event**
+
+* * **Lambda expressions (=>)**
+
     
 ## 3. 類別設計相關
 
