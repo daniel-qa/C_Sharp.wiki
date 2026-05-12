@@ -25,7 +25,7 @@
 
  * [繼承擴展](https://github.com/daniel-qa/C_Sharp/wiki/%E7%B9%BC%E6%89%BF%E6%93%B4%E5%B1%95)
 
-## **4 . 資料操作與集合處理**
+## 4 . 資料操作與集合處理
 
   * [陣列與 List](https://github.com/daniel-qa/C_Sharp/wiki/%E9%99%A3%E5%88%97%E8%88%87-List)
  
@@ -33,12 +33,13 @@
 
 ## 5. 異步與多執行緒
 
-```
-    ├─ async / await
-    ├─ Task / Task<T>
-    ├─ Thread / ThreadPool / Parallel
-    └─ CancellationToken
-```
+### async / await
+
+* * **Task / Task<T>**
+
+* * **Thread / ThreadPool / Parallel**
+
+* * **CancellationToken**
 
 ## 6. 例外與錯誤處理
 
