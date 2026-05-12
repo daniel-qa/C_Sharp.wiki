@@ -59,10 +59,6 @@
 
 ## 9 .資料庫與持久化
 
-
- 
-
-
 ### Relational DB
 ```
     SQL Server
@@ -72,7 +68,18 @@
 ### NoSQL / Cloud Data Store
 
   * * **基礎概念層**
-  * * *  [Schema-less](https://github.com/daniel-qa/C_Sharp/wiki/Schema%E2%80%90less)
+
+  * * * [**Schema-less**](https://github.com/daniel-qa/C_Sharp/wiki/Schema%E2%80%90less)
+
+  * * * Document model
+
+  * * * Key-Value model
+
+  * * * JSON data structure
+
+  * * * SDK CRUD
+
+  * * * LINQ query
 
   * * **Cosmos DB（基礎操作層）**
 
