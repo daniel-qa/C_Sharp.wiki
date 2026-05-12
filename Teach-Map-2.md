@@ -72,9 +72,12 @@
 ```
 ### NoSQL / Cloud Data Store
 
-  * * 基礎概念層
+  * * **基礎概念層**
   * * *  [Schema-less](https://github.com/daniel-qa/C_Sharp/wiki/Schema%E2%80%90less)
 
+  * * **Cosmos DB（基礎操作層）**
+
+  * * **架構設計層（Distributed Data Design ⭐）**
 ```
 9. 資料庫與持久化
     ├─ Relational DB
