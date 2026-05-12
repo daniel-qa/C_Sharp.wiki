@@ -61,7 +61,19 @@
 
 * [Cosmos DB 實戰：LINQ 查詢與平行處理優化](https://github.com/daniel-qa/C_Sharp/wiki/Cosmos-DB-%E5%AF%A6%E6%88%B0%EF%BC%9ALINQ-%E6%9F%A5%E8%A9%A2%E8%88%87%E5%B9%B3%E8%A1%8C%E8%99%95%E7%90%86%E5%84%AA%E5%8C%96)
 
-* [Schema-less](https://github.com/daniel-qa/C_Sharp/wiki/Schema%E2%80%90less)
+ 
+
+
+### Relational DB
+```
+    SQL Server
+    EF Core
+    Dapper
+```
+### NoSQL / Cloud Data Store
+
+  * * 基礎概念層
+  * * *  [Schema-less](https://github.com/daniel-qa/C_Sharp/wiki/Schema%E2%80%90less)
 
 ```
 9. 資料庫與持久化
