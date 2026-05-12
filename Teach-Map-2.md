@@ -69,6 +69,8 @@
 
   * * **基礎概念層**
 
+  * * * **CAP 定理 (Consistency, Availability, Partition Tolerance) ⭐ 理論核心**
+
   * * * [**Schema-less**](https://github.com/daniel-qa/C_Sharp/wiki/Schema%E2%80%90less)
 
   * * * Document model
