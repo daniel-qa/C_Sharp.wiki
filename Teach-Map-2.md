@@ -121,10 +121,10 @@
 
 ## 10. 設計模式與架構
 
- * [MVC / MVVM / Clean Architecture](https://github.com/daniel-qa/C_Sharp/wiki/MVC---MVVM---Clean-Architecture)
+### [MVC / MVVM / Clean Architecture](https://github.com/daniel-qa/C_Sharp/wiki/MVC---MVVM---Clean-Architecture)
 
 
-  * [LINQ to SQL,Cosmos DB SDK](https://github.com/daniel-qa/C_Sharp/wiki/LINQ-to-SQL---Cosmos-DB-SDK)
+### [LINQ to SQL,Cosmos DB SDK](https://github.com/daniel-qa/C_Sharp/wiki/LINQ-to-SQL---Cosmos-DB-SDK)
 
 ## 11. 工具與測試
 
