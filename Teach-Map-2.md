@@ -114,9 +114,10 @@
 
 ## 11. 工具與測試
 
-```
-    ├─ Logging: ILogger / Serilog / NLog
-    ├─ 單元測試: xUnit / NUnit / MSTest
-    ├─ 反射 Reflection
-    └─ Attribute / Annotation
-```
+### Logging: ILogger / Serilog / NLog
+
+### 單元測試: xUnit / NUnit / MSTest
+
+### 反射 Reflection
+
+### Attribute / Annotation
