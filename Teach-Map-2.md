@@ -7,7 +7,7 @@
 
 * * **值型別: int, double, bool, struct**
 
-* * **參考型別: class, interface, string, object**
+* * [**參考型別: class, interface, string, object**](https://github.com/daniel-qa/C_Sharp/wiki/%E5%8F%83%E8%80%83%E5%9E%8B%E5%88%A5:-class,-interface,-string,-object)
 
 ### 變數與常數
 * * **控制流程**
