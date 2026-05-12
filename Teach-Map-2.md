@@ -93,6 +93,13 @@
 
 
   * * **架構設計層（Distributed Data Design ⭐）**
+  * * * Partition Key（核心設計）
+  * * * RU cost model（成本控制）
+  * * * Consistency level（一致性模型）
+  * * * Indexing policy（索引策略）
+  * * * Change Feed（事件流）
+  * * * Query pattern design（查詢模式設計）
+
 ```
 9. 資料庫與持久化
     ├─ Relational DB
