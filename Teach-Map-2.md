@@ -77,6 +77,12 @@
 
   * * **Cosmos DB（基礎操作層）**
 
+```
+        │   ├─ Cosmos DB SDK
+        │   ├─ Container / Item 操作
+        │   ├─ LINQ to Cosmos DB
+        │   └─ Query API（SQL-like query）
+```
   * * **架構設計層（Distributed Data Design ⭐）**
 ```
 9. 資料庫與持久化
