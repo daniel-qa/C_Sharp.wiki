@@ -100,38 +100,6 @@
   * * * Change Feed（事件流）
   * * * Query pattern design（查詢模式設計）
 
-```
-9. 資料庫與持久化
-    ├─ Relational DB
-    │   ├─ SQL Server
-    │   ├─ EF Core
-    │   └─ Dapper
-    │
-    └─ NoSQL / Cloud Data Store
-        ├─ 基礎概念層
-        │   ├─ Schema-less ⭐
-        │   ├─ Document model
-        │   ├─ Key-Value model
-        │   ├─ JSON data structure
-        │   ├─ SDK CRUD
-        │   └─ LINQ query
-        │
-        ├─ Cosmos DB（基礎操作層）
-        │   ├─ Cosmos DB SDK
-        │   ├─ Container / Item 操作
-        │   ├─ LINQ to Cosmos DB
-        │   └─ Query API（SQL-like query）
-        │
-        └─ 架構設計層（Distributed Data Design ⭐）
-            ├─ Partition Key（核心設計）
-            ├─ RU cost model（成本控制）
-            ├─ Consistency level（一致性模型）
-            ├─ Indexing policy（索引策略）
-            ├─ Change Feed（事件流）
-            └─ Query pattern design（查詢模式設計）
-```
-
-
 ## 10. 設計模式與架構
 
  * [MVC / MVVM / Clean Architecture](https://github.com/daniel-qa/C_Sharp/wiki/MVC---MVVM---Clean-Architecture)
