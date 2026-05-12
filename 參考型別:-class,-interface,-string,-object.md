@@ -1,0 +1,1 @@
+參考型別: class, interface, string, object
