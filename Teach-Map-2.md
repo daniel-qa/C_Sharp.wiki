@@ -43,11 +43,11 @@
 
 ## 6. 例外與錯誤處理
 
-```
-    ├─ try / catch / finally
-    ├─ throw / throw new
-    └─ 自訂 Exception 
-```
+### try / catch / finally
+
+### throw / throw new
+
+### 自訂 Exception 
 
 ## 7. 檔案與資料序列化
 
