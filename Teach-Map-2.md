@@ -61,11 +61,13 @@
 ## 9 .資料庫與持久化
 
 ### Relational DB
-```
-    SQL Server
-    EF Core
-    Dapper
-```
+
+* * **SQL Server**
+
+* * **EF Core**
+
+* * **Dapper**
+
 ### NoSQL / Cloud Data Store
 
   * * **基礎概念層**
