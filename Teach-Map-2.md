@@ -105,7 +105,6 @@
     └─ REST API 設計規範
     ├─ HTTP Methods & Status Codes
     └─ DTO (Data Transfer Object) 設計
-
 ```    
 
 ## 9 .資料庫與持久化
