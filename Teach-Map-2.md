@@ -91,7 +91,22 @@
 ## 8 . 網路與 API
     
   * [REST API](https://github.com/daniel-qa/C_Sharp/wiki/REST-API)
-    
+
+```
+8. 網路與 API (優化版)
+    ├─ ASP.NET Core Web API
+    │  ├─ Controller & Routing (Attribute Routing)
+    │  ├─ Dependency Injection (服務注入) ⭐
+    │  ├─ Middleware (中間件)
+    │  │  ├─ Exception Handling (全域錯誤處理)
+    │  │  └─ CORS (跨域處理)
+    │  ├─ Model Binding & Validation
+    │  └─ Swagger / OpenAPI (與前端對接的契約)
+    └─ REST API 設計規範
+    ├─ HTTP Methods & Status Codes
+    └─ DTO (Data Transfer Object) 設計
+
+```    
 
 ## 9 .資料庫與持久化
 
