@@ -65,11 +65,18 @@ C# 技術分類心智圖
     ├─ XML: LINQ to XML
     └─ CSV / 其他格式
 
-8. 網路與 API
-    ├─ HttpClient
-    ├─ REST API
-    ├─ SignalR
-    └─ gRPC
+8. 網路與 API (優化版)
+    ├─ ASP.NET Core Web API
+    │  ├─ Controller & Routing (Attribute Routing)
+    │  ├─ Dependency Injection (服務注入) ⭐
+    │  ├─ Middleware (中間件)
+    │  │  ├─ Exception Handling (全域錯誤處理)
+    │  │  └─ CORS (跨域處理)
+    │  ├─ Model Binding & Validation
+    │  └─ Swagger / OpenAPI (與前端對接的契約)
+    └─ REST API 設計規範
+    ├─ HTTP Methods & Status Codes
+    └─ DTO (Data Transfer Object) 設計
 
 9. 資料庫與持久化
     ├─ Relational DB
