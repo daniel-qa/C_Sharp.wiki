@@ -7,7 +7,7 @@
 sqlSELECT c.gradeIds, c.subjectId, c.periodId, c.type, c.level 
 FROM c WHERE c.pid = null AND c.periodId = '...'
 ```
-Cosmos 是按 RU（Request Unit）計費，全掃很貴，而且慢。
+**Cosmos 是按 RU（Request Unit）計費，全掃很貴，而且慢。**
 
 這樣做的好處
 
