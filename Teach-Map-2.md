@@ -147,6 +147,17 @@
 
  * * * [**Cosmos DB 實戰：LINQ 查詢與平行處理優化**](https://github.com/daniel-qa/C_Sharp/wiki/Cosmos-DB-%E5%AF%A6%E6%88%B0%EF%BC%9ALINQ-%E6%9F%A5%E8%A9%A2%E8%88%87%E5%B9%B3%E8%A1%8C%E8%99%95%E7%90%86%E5%84%AA%E5%8C%96)
 
+* * * Query API（SQL-like query） ⭐
+
+```
+	SELECT / WHERE
+	ORDER BY
+	OFFSET LIMIT
+	ARRAY_CONTAINS
+	JOIN
+	Aggregate Functions
+```
+
 
   * * **架構設計層（Distributed Data Design ⭐）**
   * * * Partition Key（核心設計）
