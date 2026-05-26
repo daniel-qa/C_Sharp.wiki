@@ -3,7 +3,7 @@
 ```
 陣列與 List
 ├─ 一維陣列 (e.g., double[])
-├─ 多維陣列 (e.g., double[,]) ← 這裡
+├─ 多維陣列 (e.g., double[,]) 
 └─ 鋸齒陣列 (e.g., double[][])
 ```
 
