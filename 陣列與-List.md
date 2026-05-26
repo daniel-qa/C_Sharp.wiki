@@ -6,6 +6,66 @@
 ├─ 多維陣列 (e.g., double[,]) 
 └─ 鋸齒陣列 (e.g., double[][])
 ```
+* **多維陣列**
+
+**double[,] 是 C# 的：*
+
+二維陣列（Two-Dimensional Array）
+
+表示：
+
+```
+double[,] matrix
+```
+
+意思是：
+
+**「由 double 組成的矩陣型陣列」**
+
+📦 結構概念
+
+```
+double[,]
+=
+[
+  [1.1, 2.2, 3.3],
+  [4.4, 5.5, 6.6]
+]
+```
+
+像數學矩陣：
+
+row × column
+
+🧠 宣告方式
+
+建立 2x3 矩陣
+
+```
+double[,] scores = new double[2,3];
+```
+
+意思：
+
+2 rows
+
+3 columns
+
+✍️ 賦值
+
+```
+scores[0,0] = 95.5;
+scores[0,1] = 88.2;
+scores[1,2] = 76.4;
+```
+📖 讀取
+
+```
+Console.WriteLine(scores[0,1]);
+```
+
+
+***
 
 ##  陣列與 List
 
