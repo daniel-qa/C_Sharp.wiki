@@ -1,12 +1,11 @@
 [#](https://learn.microsoft.com/zh-tw/dotnet/api/system.collections.generic.list-1?view=net-8.0)
 
 ```
-資料操作與集合處理
-    ├─ 陣列與 List ← 歸類在這裡！
-    │    ├─ 一維陣列 (e.g., double[])
-    │    ├─ 多維陣列 (e.g., double[,]) ← 這裡
-    │    └─ 鋸齒陣列 (e.g., double[][])
-    └─ LINQ
+
+    陣列與 List ← 歸類在這裡！
+     ├─ 一維陣列 (e.g., double[])
+     ├─ 多維陣列 (e.g., double[,]) ← 這裡
+     └─ 鋸齒陣列 (e.g., double[][])
 ```
 
 ##  陣列與 List
