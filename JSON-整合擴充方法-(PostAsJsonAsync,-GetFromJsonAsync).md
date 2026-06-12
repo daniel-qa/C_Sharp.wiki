@@ -52,7 +52,7 @@ var content = new StringContent(json, Encoding.UTF8, "application/json");
 var response = await _httpClient.PostAsync("api/user", content);
 ```
 
-現代 Vibe Coding 最愛的懶人寫法（PostAsJsonAsync）：
+**現代 Vibe Coding 最愛的懶人寫法（PostAsJsonAsync）：**
 
 ```
 // 一行搞定：自動轉 JSON、自動加 Header、自動 POST 噴出去
