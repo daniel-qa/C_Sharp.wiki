@@ -21,3 +21,18 @@ var response = await httpClient.PostAsJsonAsync(jobStartUrl, json);
 csharpvar response = await httpClient.PostAsJsonAsync<JsonElement>(jobStartUrl, json);
 ```
 換句話說，TValue 可以是任何類型，例如：
+
+
+```
+// TValue = 你自己定義的 DTO 類別
+var response = await httpClient.PostAsJsonAsync(url, new MyRequestDto { Name = "Alice" });
+
+// TValue = anonymous type
+var response = await httpClient.PostAsJsonAsync(url, new { name = "Alice", age = 30 });
+
+// TValue = JsonElement
+var response = await httpClient.PostAsJsonAsync(url, jsonElement);
+
+// TValue = string（雖然技術上可行，但會把字串本身當成 JSON 值序列化，例如變成 "abc" 帶引號）
+var response = await httpClient.PostAsJsonAsync(url, "hello");
+```
