@@ -3,6 +3,33 @@
 [#](https://learn.microsoft.com/zh-tw/dotnet/standard/serialization/system-text-json/httpclient-extensions)
 
 
+方法簽章本身就規定了參數順序和類型，這是 C# 編譯器強制檢查的，不是隨意安排的。
+根據官方文件的方法簽章：
+```
+public static Task<HttpResponseMessage> PostAsJsonAsync<TValue>(
+    this HttpClient client,      // 第1個參數：擴充方法的呼叫者本身
+    string? requestUri,          // 第2個參數：目標 URL
+    TValue value,                 // 第3個參數：要送出的內容
+    CancellationToken cancellationToken = default  // 第4個參數：選用
+);
+```
+對應到你的呼叫：
+```
+csharpvar response = await httpClient.PostAsJsonAsync(jobStartUrl, json);
+//                            ↑                           ↑           ↑
+//                        client                       requestUri    value
+```
+
+**httpClient 對應 this HttpClient client（因為這是擴充方法，httpClient.XXX(...) 寫法時，httpClient 自動填入第一個參數）***
+
+**jobStartUrl（型別 string）對應第二個參數 requestUri**
+
+**json（型別 JsonElement，也就是 TValue）對應第三個參數 value**
+
+
+
+***
+
 
 
 * **TValue** 是這個方法定義時使用的**泛型類型參數（generic type parameter）**，不是固定的類型，而是一個「**占位符**」，代表「**呼叫時你傳入什麼類型，它就是什麼類型**」。
