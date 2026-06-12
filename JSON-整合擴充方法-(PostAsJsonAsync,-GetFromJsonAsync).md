@@ -36,3 +36,27 @@ var response = await httpClient.PostAsJsonAsync(url, jsonElement);
 // TValue = string（雖然技術上可行，但會把字串本身當成 JSON 值序列化，例如變成 "abc" 帶引號）
 var response = await httpClient.PostAsJsonAsync(url, "hello");
 ```
+
+
+* **情境：你自己寫的方法也是泛型的**
+
+```
+csharppublic async Task<TResponse> SendRequestAsync<TRequest, TResponse>(
+    string url, 
+    TRequest payload)
+{
+    var response = await httpClient.PostAsJsonAsync(url, payload);
+    response.EnsureSuccessStatusCode();
+    return await response.Content.ReadFromJsonAsync<TResponse>();
+}
+```
+呼叫端編譯器會自動推斷 TRequest 和 TResponse：
+
+```
+csharpvar result = await SendRequestAsync<MyRequestDto, MyResponseDto>(url, myRequest);
+```
+或者讓編譯器自己推斷：
+
+```
+csharpvar result = await SendRequestAsync<JsonElement, JsonElement>(jobStartUrl, json);
+```
