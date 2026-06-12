@@ -92,6 +92,19 @@
     
   * [REST API](https://github.com/daniel-qa/C_Sharp/wiki/REST-API)
 
+
+### ASP.NET Core Web API (Server 端接收)
+
+
+### HTTP 用戶端 (Client 端發送) ⭐ [PostAsJsonAsync 歸類在此]
+
+* * **HttpClient & IHttpClientFactory**
+
+* * **JSON 整合擴充方法 (PostAsJsonAsync, GetFromJsonAsync)**
+	
+	
+### REST API 設計規範	
+
 ```
 8. 網路與 API (優化版)
     ├─ ASP.NET Core Web API
