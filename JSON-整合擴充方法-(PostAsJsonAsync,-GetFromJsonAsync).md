@@ -27,7 +27,16 @@ csharpvar response = await httpClient.PostAsJsonAsync(jobStartUrl, json);
 **json（型別 JsonElement，也就是 TValue）對應第三個參數 value**
 
 
+*  **C# 是強型別語言，編譯器會依照「位置」(positional)去比對參數類型**
 
+
+* **想避免靠順序記憶，可以用具名參數（named arguments）：**
+
+```
+csharpvar response = await httpClient.PostAsJsonAsync(
+    requestUri: jobStartUrl, 
+    value: json);
+```
 ***
 
 
