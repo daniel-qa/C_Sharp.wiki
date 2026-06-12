@@ -39,6 +39,29 @@ csharpvar response = await httpClient.PostAsJsonAsync(
 ```
 ***
 
+* **為什麼要用 PostAsJsonAsync?**
+
+傳統囉嗦的寫法：
+
+```
+// 1. 序列化
+var json = JsonSerializer.Serialize(myDto);
+// 2. 設定 Header 與編碼
+var content = new StringContent(json, Encoding.UTF8, "application/json");
+// 3. 發送
+var response = await _httpClient.PostAsync("api/user", content);
+```
+
+現代 Vibe Coding 最愛的懶人寫法（PostAsJsonAsync）：
+
+```
+// 一行搞定：自動轉 JSON、自動加 Header、自動 POST 噴出去
+var response = await _httpClient.PostAsJsonAsync("api/user", myDto);
+```
+
+
+***
+
 
 
 * **TValue** 是這個方法定義時使用的**泛型類型參數（generic type parameter）**，不是固定的類型，而是一個「**占位符**」，代表「**呼叫時你傳入什麼類型，它就是什麼類型**」。
