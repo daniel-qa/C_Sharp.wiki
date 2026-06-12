@@ -108,11 +108,11 @@
 
 * * **Swagger / OpenAPI (與前端對接的契約)**
 
-### HTTP 用戶端 (Client 端發送) ⭐ [PostAsJsonAsync 歸類在此]
+### HTTP 用戶端 (Client 端發送)
 
 * * **HttpClient & IHttpClientFactory**
 
-* * **JSON 整合擴充方法 (PostAsJsonAsync, GetFromJsonAsync)**
+* * [**JSON 整合擴充方法 (PostAsJsonAsync, GetFromJsonAsync)**](https://github.com/daniel-qa/C_Sharp/wiki/JSON-%E6%95%B4%E5%90%88%E6%93%B4%E5%85%85%E6%96%B9%E6%B3%95-(PostAsJsonAsync,-GetFromJsonAsync))
 	
 	
 ### REST API 設計規範	
