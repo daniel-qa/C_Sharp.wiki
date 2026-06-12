@@ -95,6 +95,18 @@
 
 ### ASP.NET Core Web API (Server 端接收)
 
+* * **Controller & Routing (Attribute Routing)**
+
+* * **Dependency Injection (服務注入)**
+* * **Middleware (中間件)**
+
+* * * **Exception Handling (全域錯誤處理)**
+
+* * * **CORS (跨域處理)**
+
+* * **Model Binding & Validation**
+
+* * **Swagger / OpenAPI (與前端對接的契約)**
 
 ### HTTP 用戶端 (Client 端發送) ⭐ [PostAsJsonAsync 歸類在此]
 
