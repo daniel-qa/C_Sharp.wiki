@@ -18,6 +18,8 @@ js 定義
     }
 ```
 
+**使用 HTTP POST 的方式來傳遞參數**
+
 ```
         // AI Marking (AI 批閱) - 主觀題（正式）
         [ProducesDefaultResponseType]
