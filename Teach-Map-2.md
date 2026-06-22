@@ -95,7 +95,7 @@
 
 ### ASP.NET Core Web API (Server 端接收)
 
-* * **Controller & Routing (Attribute Routing)**
+* * [**Controller & Routing (Attribute Routing)**](https://github.com/daniel-qa/C_Sharp/wiki/Controller-&-Routing-(Attribute-Routing))
 
 * * **Dependency Injection (服務注入)**
 * * **Middleware (中間件)**
