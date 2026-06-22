@@ -7,6 +7,15 @@
 
 * ex
 
+js 定義
+
+```
+    // AI 批閱結果查詢
+    aiMarkingGetGradeQuestion: function (data) {
+        return post('/test/aimarking-get-grade-question', data)
+    }
+```
+
 ```
         // AI Marking (AI 批閱) - 主觀題（正式）
         [ProducesDefaultResponseType]
