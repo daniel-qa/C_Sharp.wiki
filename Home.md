@@ -19,7 +19,6 @@ var (_, blob_sas) = _azureStorage.GetBlobContainerSAS(tmid, BlobContainerSasPerm
 ```
 其他常見用法：
 ```
-```
 _ = SomeMethod();                    // 忽略回傳值
 if (int.TryParse(s, out _)) { }      // 只要成功與否，不要解析結果
 ```
